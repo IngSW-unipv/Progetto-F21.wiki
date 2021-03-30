@@ -1,12 +1,12 @@
-### Visualizzazione della programmazione dei film
+## UC1: Visualizzazione della programmazione dei film
 
 Uno spettatore visita il sito web del cinema. Il sito web mostra l'elenco dei film disponibili, la sua descrizione breve e le date delle proiezioni (con le relative fasce orarie) e la disponibilità dei posti nelle proiezioni dei giorni a seguire. Lo spettatore può selezionare un film. Il sito web mostra la descrizione dettagliata del film.
 
-### Gestione della programmazione da parte del cinema
+## UC2: Gestione della programmazione da parte del cinema
 
 Un impiegato del cinema può definire una nuova proiezione di un film effettuata in una sala specifica in un determinato giorno e fascia oraria. L'impiegato può visualizzare l'elenco delle proiezioni già definite; può anche annullare delle proiezioni già definite o modificarne i dettagli.
 
-### Acquisto di uno o più biglietti
+## UC3: Acquisto di uno o più biglietti
 
 - **Portata**: Prenotazione cinema.
 - **Livello**: Obiettivo dello spettatore.
@@ -46,7 +46,7 @@ Un impiegato del cinema può definire una nuova proiezione di un film effettuata
       (bisogna tenere traccia degli utenti oppure una volta comprato il biglietto viene dato al cliente e finisce lì?)
       - login utente / gestione profilo?
   - Gestione pagamenti
-- Gestione dei posti nelle sale fisiche da parte del cinema
-- Gestione programmazione da parte del cinema
-- Verifica biglietti da parte del cinema (all'ingresso?)
+- ## UC4: Gestione dei posti nelle sale fisiche da parte del cinema (inserimento della disposizione dei posti delle sale su una planimetria modificabile/standard)
+- ## UC5: Gestione programmazione da parte del cinema
+- ## UC6: Verifica biglietti da parte del cinema (all'ingresso?)
 -->
