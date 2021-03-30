@@ -1,5 +1,6 @@
 ## 1. Requisiti funzionali:
-<!--
+
+<!-- INFO (di cosa consistono questa tipologia di requisiti):
 Definizioni di servizi che il sistema deve fornire. Indicano come il sistema dovrebbe reagire a particolari input e come dovrebbe comportarsi (o anche come non dovrebbe) in particolari situazioni.
 --> 
 
@@ -21,14 +22,7 @@ Il sistema deve consentire:
 
 ## 2. Requisiti non funzionali:
 
-> ### _2.1 Requisiti di prodotto:_
-> ### _2.2 Requisiti organizzativi:_
-> ### _2.3 Requisiti esterni:_
-> _SIAE (Società Italiana degli Autori ed Editori)._
-Per informazioni sui diritti relativi alle opere cinematografiche o assimilate visitare il seguente link:
-> * https://www.siae.it/it/chi-siamo/i-repertori/cinema
-
-<!--
+<!-- INFO (di cosa consistono questa tipologia di requisiti):
 Vincoli sulle funzioni o servizi offerti dal sistema. Includono vincoli temporali e sul processo di sviluppo e vincoli imposti dagli standard. Si applicano all'intero sistema, non su specifiche funzioni
 Essi si dividono in tre categorie:
 * Requisiti del prodotto (specificano o limitano il comportamento del software; es.: prestazioni, memoria, affidabilità,...)
@@ -36,19 +30,27 @@ Essi si dividono in tre categorie:
 * Requisiti esterni (requisiti che derivano da fattori esterni al sistema; es: requisiti normativi,...)
 --> 
 
+> ### _2.1 Requisiti di prodotto:_
+
+> ### _2.2 Requisiti organizzativi:_
+
+* Sviluppo di una piattaforma web based che consenta di gestire tutte le operazioni descritte nella parte dei requisiti funzionali (questa piattaforma deve poter funzionare sulle versioni più recenti dei principali         browser, es: chrome, safari, firefox, ecc...);
+* Sviluppo di un DB che consenta di immagazzinare tutte le informazioni che servono al sistema, per garantire un servizio efficiente;
+
+> ### _2.3 Requisiti esterni:_
+* Diritti relativi alle opere cinematografiche o assimilate ( _SIAE - Società Italiana degli Autori ed Editori_ ), visitare il seguente link:
+https://www.siae.it/it/chi-siamo/i-repertori/cinema
 
 ***
 
 ## 3. Requisiti di dominio: 
 
-<!-- 
+<!-- INFO (di cosa consistono questa tipologia di requisiti):
 Derivano dal dominio applicativo
 * espressi con termini del dominio
 * facendo riferimenti a concetti propri del dominio
 
 Sono spesso requisiti specialistici e per essere compresi potrebbero richiedere una formazione specifica nel dominio di riferimento (es. finanziario, aeronautico...)
-* per gli esperti di dominio alcuni requisiti appaiono talmente ovvi che non vengono esplicitati
 --> 
-
 
 ***
