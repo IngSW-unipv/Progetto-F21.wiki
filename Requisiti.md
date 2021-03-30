@@ -17,6 +17,8 @@ Il sistema deve consentire:
 * L'eventualità di effettuare sconti su biglietti;
 * L'invio della ricevuta di avvenuto pagamento e del relativo biglietto per certificare la prenotazione del film;
 * La non partecipazione ad una proiezione di un film qualora non si abbia l'età minima per poter partecipare (ad esempio nei film horror);
+* Di controllare il biglietto mostrato dallo spettatore, nella data in cui si presenta per visionare il film;
+* Di effettuare controlli sulle date (ovviamente: datetime visione del film >= datetime corrente);  
 
 ***
 
@@ -33,22 +35,26 @@ Essi si dividono in tre categorie:
 > ### _2.1 Requisiti di prodotto:_
 
 * Generare un PDF contenete le informazioni inerenti la prenotazione (conferma pagamento ed informazioni proiezione film selezionata) che non sia di dimensioni troppo eccessive (nell'ordine di qualche MByte al massimo);
+* L'email con le informazioni inerenti l'avvenuto pagamento e l'informazione della proiezione selezionata deve arrivare al diretto interessato (lo spettatore che ha prenotato), entro al massimo 30 minuti;
 * Il sistema deve garantire una persistenza delle informazioni inerenti le prenotazioni, in alcuni casi specifici (ad esempio se due persone stanno prenotando contemporaneamente, o se per qualche altro motivo la transazione dovesse fallire);
-* Il sistema deve garantire e verificare che le transazioni vadano a buon fine, prima di generare la ricevuta.
-* Implementazione di uno strato di sicurezza che non consenta:
-   * l'inserimento di chiavi di identificazione dell'utente che siano troppo minimali/basilari.
-   * che utenti possano ricavare informazioni degli altri utenti (ad esempio tramite SQL injection).
+* Il sistema deve garantire e verificare che le transazioni vadano a buon fine, prima di generare la ricevuta e inviare l'email.
+* Implementazione di uno strato di sicurezza che:
+   * non consenta l'inserimento di chiavi di identificazione dell'utente che siano troppo minimali/basilari.
+   * non consenta che utenti possano ricavare informazioni degli altri utenti.
+   * consenta di gestire il pagamento con doppia autenticazione (generalmente avviene tramite telefono/email).
 
 > ### _2.2 Requisiti organizzativi:_
 
 * Sviluppo di una piattaforma _web based_ che consenta di gestire tutte le operazioni descritte nella parte dei requisiti funzionali (questa piattaforma deve poter funzionare sulle versioni più recenti dei principali         browser, es: chrome, safari, firefox, ecc...);
 * "Comunicazione" con i maggiori gestori dei diversi possibili circuiti di pagamento, che lo spettatore può selezionare come metodi di pagamento (es: Nexi, Mastercard, ecc...); 
 * Sviluppo di un DB che consenta di immagazzinare tutte le informazioni che servono al sistema, per garantire un servizio efficiente;
-* Sfruttare il servizio di posta elettronica (SMTP) per poter inviare una email allo spettatore, contenente la ricevuta dell'avvenuto pagamento e le informazioni relative al suo biglietto
+* Sfruttare il servizio di posta elettronica (SMTP) per poter inviare una email allo spettatore, contenente la ricevuta dell'avvenuto pagamento e le informazioni relative al suo biglietto.
 
 > ### _2.3 Requisiti esterni:_
 * Diritti relativi alle opere cinematografiche o assimilate ( _SIAE - Società Italiana degli Autori ed Editori_ ), visitare il seguente link:
 https://www.siae.it/it/chi-siamo/i-repertori/cinema
+* Gestione del pagamento online con doppia autenticazione: 
+https://www.agendadigitale.eu/cittadinanza-digitale/pagamenti-digitali/pagamento-online-con-doppia-autenticazione-tutto-quello-che-ce-da-sapere/
 
 ***
 
