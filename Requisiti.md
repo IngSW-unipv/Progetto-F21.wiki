@@ -5,7 +5,7 @@ Definizioni di servizi che il sistema deve fornire. Indicano come il sistema dov
 --> 
 
 Il sistema deve consentire:
-* L'autenticazione degli utenti (registrazione e login);
+* L'autenticazione degli spettatori (registrazione e login);
 * La programmazione delle proiezione dei film nelle diverse sale;
 * Mostrare i film disponibili in un determinato cinema, in una specifica data;
 * La possibilità di aggiungere nuove sale, permettendo di disporre i posti in qualche configurazione specifica;
@@ -32,10 +32,19 @@ Essi si dividono in tre categorie:
 
 > ### _2.1 Requisiti di prodotto:_
 
+* Generare un PDF contenete le informazioni inerenti la prenotazione (conferma pagamento ed informazioni proiezione film selezionata) che non sia di dimensioni troppo eccessive (nell'ordine di qualche MByte al massimo);
+* Il sistema deve garantire una persistenza delle informazioni inerenti le prenotazioni, in alcuni casi specifici (ad esempio se due persone stanno prenotando contemporaneamente, o se per qualche altro motivo la transazione dovesse fallire);
+* Il sistema deve garantire e verificare che le transazioni vadano a buon fine, prima di generare la ricevuta.
+* Implementazione di uno strato di sicurezza che non consenta:
+   * l'inserimento di chiavi di identificazione dell'utente che siano troppo minimali/basilari.
+   * che utenti possano ricavare informazioni degli altri utenti (ad esempio tramite SQL injection).
+
 > ### _2.2 Requisiti organizzativi:_
 
-* Sviluppo di una piattaforma web based che consenta di gestire tutte le operazioni descritte nella parte dei requisiti funzionali (questa piattaforma deve poter funzionare sulle versioni più recenti dei principali         browser, es: chrome, safari, firefox, ecc...);
+* Sviluppo di una piattaforma _web based_ che consenta di gestire tutte le operazioni descritte nella parte dei requisiti funzionali (questa piattaforma deve poter funzionare sulle versioni più recenti dei principali         browser, es: chrome, safari, firefox, ecc...);
+* "Comunicazione" con i maggiori gestori dei diversi possibili circuiti di pagamento, che lo spettatore può selezionare come metodi di pagamento (es: Nexi, Mastercard, ecc...); 
 * Sviluppo di un DB che consenta di immagazzinare tutte le informazioni che servono al sistema, per garantire un servizio efficiente;
+* Sfruttare il servizio di posta elettronica (SMTP) per poter inviare una email allo spettatore, contenente la ricevuta dell'avvenuto pagamento e le informazioni relative al suo biglietto
 
 > ### _2.3 Requisiti esterni:_
 * Diritti relativi alle opere cinematografiche o assimilate ( _SIAE - Società Italiana degli Autori ed Editori_ ), visitare il seguente link:
