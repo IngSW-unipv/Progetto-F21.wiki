@@ -26,6 +26,7 @@ Un impiegato del cinema può definire una nuova proiezione di un film effettuata
     1. Autorizza il pagamento.
     1. Ottiene il biglietto e la relativa ricevuta di avvenuto pagamento.
 - **Scenari alternativi**:
+    1. Se lo spettatore (o gli spettatori) non ha (hanno) un'età permessa per poter visionare quello specifico film, viene generato un messaggio di errore e impedito l'acquisto.
     1. Se la fascia oraria selezionata dallo spettatore non ha posti liberi viene generato un messaggio di errore e viene impedito l'acquisto.
     1. Se almeno uno dei posti prenotati è stato già acquistato da un altro spettatore contemporaneamente alla fase di scelta dello spettatore corrente viene generato un messaggio di errore e viene impedito l'acquisto.
     1. Se la transazione di pagamento non va a buon fine lo spettatore viene informato e l'acquisto viene annullato.
