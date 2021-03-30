@@ -1,8 +1,21 @@
 ## 1. Requisiti funzionali:
-
 <!--
 Definizioni di servizi che il sistema deve fornire. Indicano come il sistema dovrebbe reagire a particolari input e come dovrebbe comportarsi (o anche come non dovrebbe) in particolari situazioni.
 --> 
+
+Il sistema deve consentire:
+* L'autenticazione degli utenti (registrazione e login);
+* La programmazione delle proiezione dei film nelle diverse sale;
+* Mostrare i film disponibili in un determinato cinema, in una specifica data;
+* La possibilità di aggiungere nuove sale, permettendo di disporre i posti in qualche configurazione specifica;
+* La possibilità di mostrare a chi vuole prenotare la partecipazione alla visione di uno specifico film i posti disponibili in quella determinata sala (e quelli occupati);
+* La prenotazione di un determinato evento (trasmissione di un film) da parte di un qualsiasi spettatore;
+* La possibilità di poter prenotare più posti di una determinata proiezione contemporaneamente (ad esempio una coppia, o una comitiva);  
+* La non prenotazione qualora non ci sia precedentemente registrati;
+* La gestione concorrente delle prenotazioni;
+* L'eventualità di effettuare sconti su biglietti;
+* L'invio della ricevuta di avvenuto pagamento e del relativo biglietto per certificare la prenotazione del film;
+* La non partecipazione ad una proiezione di un film qualora non si abbia l'età minima per poter partecipare (ad esempio nei film horror);
 
 ***
 
