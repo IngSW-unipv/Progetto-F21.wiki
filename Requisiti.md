@@ -11,6 +11,7 @@ Il sistema deve consentire:
 * La possibilità di aggiungere nuove sale, permettendo di disporre i posti in qualche configurazione specifica;
 * La possibilità di mostrare a chi vuole prenotare la partecipazione alla visione di uno specifico film i posti disponibili in quella determinata sala (e quelli occupati);
 * La prenotazione di un determinato evento (trasmissione di un film) da parte di un qualsiasi spettatore;
+* La gestione di eventuali problematiche che si possono verificare al momento dell'acquisto del biglietto;
 * La possibilità di poter prenotare più posti di una determinata proiezione contemporaneamente (ad esempio una coppia, o una comitiva);  
 * La non prenotazione qualora non ci sia precedentemente registrati;
 * La gestione concorrente delle prenotazioni;
@@ -46,15 +47,15 @@ Essi si dividono in tre categorie:
 > ### _2.2 Requisiti organizzativi:_
 
 * Sviluppo di una piattaforma _web based_ che consenta di gestire tutte le operazioni descritte nella parte dei requisiti funzionali (questa piattaforma deve poter funzionare sulle versioni più recenti dei principali         browser, es: chrome, safari, firefox, ecc...);
-* "Comunicazione" con i maggiori gestori dei diversi possibili circuiti di pagamento, che lo spettatore può selezionare come metodi di pagamento (es: Nexi, Mastercard, ecc...); 
+* "Comunicazione" con i maggiori gestori dei diversi possibili circuiti di pagamento, che lo spettatore può selezionare come metodi di pagamento, al momento dell'acquisto del/dei biglietto/i (es: Nexi, Mastercard, ecc...); 
 * Sviluppo di un DB che consenta di immagazzinare tutte le informazioni che servono al sistema, per garantire un servizio efficiente;
 * Sfruttare il servizio di posta elettronica (SMTP) per poter inviare una email allo spettatore, contenente la ricevuta dell'avvenuto pagamento e le informazioni relative al suo biglietto.
 
 > ### _2.3 Requisiti esterni:_
-* Diritti relativi alle opere cinematografiche o assimilate ( _SIAE - Società Italiana degli Autori ed Editori_ ), visitare il seguente link:
-https://www.siae.it/it/chi-siamo/i-repertori/cinema
 * Gestione del pagamento online con doppia autenticazione: 
-https://www.agendadigitale.eu/cittadinanza-digitale/pagamenti-digitali/pagamento-online-con-doppia-autenticazione-tutto-quello-che-ce-da-sapere/
+   * https://www.agendadigitale.eu/cittadinanza-digitale/pagamenti-digitali/pagamento-online-con-doppia-autenticazione-tutto-quello-che-ce-da-sapere/
+* Copyright ( può ricorre qualora si inserissero loghi/immagini all'interno della GUI, o in altri casi)
+   * https://www.altalex.com/guide/copyright
 
 ***
 
