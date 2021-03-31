@@ -19,7 +19,7 @@ Il sistema deve consentire:
 * L'invio della ricevuta di avvenuto pagamento e del relativo biglietto per certificare la prenotazione del film;
 * La non partecipazione ad una proiezione di un film qualora non si abbia l'età minima per poter partecipare (ad esempio nei film horror);
 * Di controllare il biglietto mostrato dallo spettatore, nella data in cui si presenta per visionare il film;
-* Di effettuare controlli sulle date (ovviamente: datetime visione del film >= datetime corrente);  
+* Di effettuare controlli sulle date (ovviamente: datetime visione del film >= datetime in cui lo spettatore sta acquistando il biglietto per la visione di quello specifico film);  
 
 ***
 
