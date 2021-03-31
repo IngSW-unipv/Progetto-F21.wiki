@@ -2,9 +2,13 @@
 
 Uno spettatore visita il sito web del cinema. Il sito web mostra l'elenco dei film disponibili, la sua descrizione breve e le date delle proiezioni (con le relative fasce orarie) e la disponibilità dei posti nelle proiezioni dei giorni a seguire. Lo spettatore può selezionare un film. Il sito web mostra la descrizione dettagliata del film.
 
+***
+
 ## UC2: Gestione della programmazione da parte del cinema
 
-Un impiegato del cinema può definire una nuova proiezione di un film effettuata in una sala specifica in un determinato giorno e fascia oraria. L'impiegato può visualizzare l'elenco delle proiezioni già definite; può anche annullare delle proiezioni già definite o modificarne i dettagli.
+L'amministratore del cinema può definire una nuova proiezione di un film effettuata in una sala specifica in un determinato giorno e fascia oraria. Egli può visualizzare l'elenco delle proiezioni già definite; può anche annullare delle proiezioni già definite o modificarne i dettagli.
+
+***
 
 ## UC3: Acquisto di uno o più biglietti
 
@@ -38,16 +42,28 @@ Un impiegato del cinema può definire una nuova proiezione di un film effettuata
     1. Differenti tipi di posto in sala (normale, premium...).
     1. Sconti (per fasce di età, gruppi...).
 
+***
+
+## UC4: Gestione dei posti nelle sale fisiche da parte del cinema
+
+L'amministratore dello specifico cinema si autentica. Gli vengono mostrate dal sito web le diverse sale presenti all'interno del "suo" cinema. Egli può inserire nuove sale fisiche, modificare gli attributi di quelle già presenti oppure eliminarle. La caratteristica principale di questo use case riguarda l' inserimento della disposizione dei posti della singola sala su una planimetria standard, eventualmente modificabile (qualora necessario).
+
+***
 
 
-<!--
-- Visualizzare programmazione film (scelta giorno e orario)
+
+<!-- USE CASE TITLE LIST:
+- UC1: Visualizzare programmazione film (scelta giorno e orario)
   - ci sono posti?
-- Comprare il biglietto (anche cumulativo) (online o in presenza)
-      (bisogna tenere traccia degli utenti oppure una volta comprato il biglietto viene dato al cliente e finisce lì?)
+*** 
+- UC2: Gestione programmazione da parte del cinema
+***
+- UC3: Comprare il biglietto (anche cumulativo) (online o in presenza)
+      (bisogna tenere traccia degli utenti oppure una volta comprato il biglietto viene dato al cliente e   finisce lì?)
       - login utente / gestione profilo?
-  - Gestione pagamenti
+      - Gestione pagamenti
+***
 - ## UC4: Gestione dei posti nelle sale fisiche da parte del cinema (inserimento della disposizione dei posti delle sale su una planimetria modificabile/standard)
-- ## UC5: Gestione programmazione da parte del cinema
-- ## UC6: Verifica biglietti da parte del cinema (all'ingresso?)
+***
+- ## UC5: Verifica biglietti da parte del cinema (all'ingresso?)
 -->
