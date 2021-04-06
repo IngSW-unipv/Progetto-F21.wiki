@@ -1,9 +1,9 @@
 ## ATTORI DEL SISTEMA
 
-* **Spettatore**: è interessato a visionare un determinato film;
-* **Amministratore**: si occupa della gestione delle disposizioni dei posti delle diverse sale e dell'inserimento della gestione delle proiezioni dei film nelle sale;
-* **Impiegato**: si occupa di fornire biglietti allo spettatore, qualora quest ultimo prenoti il biglietto _"in presenza"_;
-* **Erogatore online**: si occupa di "fornire" biglietti allo spettatore, qualora quest ultimo prenoti il biglietto _via web_;
+* **Spettatore**: è interessato a visionare le informazioni sui film attualmente in proiezione nel cinema ed eventualmente a comprare biglietti singoli o di gruppo;
+* **Amministratore**: si occupa della gestione delle sale sia nella disposizione dei posti che nella decisione delle proiezioni di film;
+* **Impiegato**: si occupa di fornire biglietti allo spettatore, qualora quest'ultimo prenoti il biglietto _"in presenza"_;
+* **Erogatore online**: si occupa di "fornire" biglietti allo spettatore, qualora quest'ultimo prenoti il biglietto _via web_;
 * **Fisco**: insieme delle strutture amministrative che si occupano della gestione delle entrate di uno Stato (nel caso specifico prenderà una percentuale su ogni biglietto erogato dal sistema).
 
 ***
