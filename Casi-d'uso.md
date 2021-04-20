@@ -21,16 +21,16 @@ L'amministratore del cinema può definire una nuova proiezione di un film effett
     - *Fisco*: Ha interesse a percepire le tasse relative all'acquisto del biglietto.
     - *Gestore dei pagamenti*: Ha interesse a garantire la transazione di acquisto del biglietto e i relativi dettagli di pagamento.
     - *Casa produttrice del film*: Ha interesse a ottenere il profitto relativo alla vendita del biglietto.
-- **Precondizioni**: Lo spettatore deve essere identificato e deve aver selezionato il film di interesse.
+- **Precondizioni**: Lo spettatore deve aver selezionato il film di interesse.
 - **Garanzia di successo**: Il successo della transazione per il pagamento (unitamente alle relative tasse) viene registrato. La prenotazione viene memorizzata e i posti disponibili vengono aggiornati. Viene inviata una ricevuta allo spettatore unitamente al biglietto acquistato.
 - **Scenario principale di successo**: Lo spettatore:
     1. Seleziona la data e la fascia oraria desiderata.
     1. Effettua la scelta del posto (o dei posti) da occupare.
-    1. Seleziona il metodo di pagamento preferito (può inserirne uno nuovo o utilizzarne uno già presente).
+    1. Inserisce i dati personali (email, nome, cognome) e il metodo di pagamento.
     1. Autorizza il pagamento.
     1. Ottiene il biglietto e la relativa ricevuta di avvenuto pagamento.
 - **Scenari alternativi**:
-    1. Se lo spettatore (o gli spettatori) non ha (hanno) un'età permessa per poter visionare quello specifico film, viene generato un messaggio di errore e impedito l'acquisto.
+    1. [UNIMPLEMENTED] Se lo spettatore (o gli spettatori) non ha (hanno) un'età permessa per poter visionare quello specifico film, viene generato un messaggio di errore e impedito l'acquisto.
     1. Se la fascia oraria selezionata dallo spettatore non ha posti liberi viene generato un messaggio di errore e viene impedito l'acquisto.
     1. Se almeno uno dei posti prenotati è stato già acquistato da un altro spettatore contemporaneamente alla fase di scelta dello spettatore corrente viene generato un messaggio di errore e viene impedito l'acquisto.
     1. Se la transazione di pagamento non va a buon fine lo spettatore viene informato e l'acquisto viene annullato.
@@ -46,8 +46,11 @@ L'amministratore del cinema può definire una nuova proiezione di un film effett
 
 ## UC4: Gestione dei posti nelle sale fisiche da parte del cinema
 
-L'amministratore dello specifico cinema si autentica. Gli vengono mostrate dal sito web le diverse sale presenti all'interno del "suo" cinema. Egli può inserire nuove sale fisiche, modificare gli attributi di quelle già presenti oppure eliminarle. La caratteristica principale di questo use case riguarda l' inserimento della disposizione dei posti della singola sala su una planimetria standard, eventualmente modificabile (qualora necessario).
+L'admin edita un file di testo.
 
+<!--
+L'amministratore dello specifico cinema si autentica. Gli vengono mostrate dal sito web le diverse sale presenti all'interno del "suo" cinema. Egli può inserire nuove sale fisiche, modificare gli attributi di quelle già presenti oppure eliminarle. La caratteristica principale di questo use case riguarda l' inserimento della disposizione dei posti della singola sala su una planimetria standard, eventualmente modificabile (qualora necessario).
+-->
 ***
 
 
