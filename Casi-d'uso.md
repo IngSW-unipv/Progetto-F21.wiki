@@ -46,7 +46,7 @@ L'amministratore del cinema può definire una nuova proiezione di un film effett
 
 ## UC4: Gestione dei posti nelle sale fisiche da parte del cinema
 
-L'admin edita un file di testo.
+La procedura di modifica della struttura delle sale è un'operazione rara, siccome è legata a un cambiamento fisico della struttura che ospita il cinema. L'amministratore che vuole modificare la struttura, modifica un file di testo che rappresenta la struttura delle sale.
 
 <!--
 L'amministratore dello specifico cinema si autentica. Gli vengono mostrate dal sito web le diverse sale presenti all'interno del "suo" cinema. Egli può inserire nuove sale fisiche, modificare gli attributi di quelle già presenti oppure eliminarle. La caratteristica principale di questo use case riguarda l' inserimento della disposizione dei posti della singola sala su una planimetria standard, eventualmente modificabile (qualora necessario).
