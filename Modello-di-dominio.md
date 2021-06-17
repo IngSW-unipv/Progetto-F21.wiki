@@ -1,1 +1,1 @@
-![IMAGE](https://github.com/IngSW-unipv/Progetto-F21/blob/main/Images/UML/Domain-Model.png)
+![IMAGE](https://github.com/IngSW-unipv/Progetto-F21/blob/main/Images/UML/DomainModel.png)
