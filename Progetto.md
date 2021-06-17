@@ -1,3 +1,3 @@
-### _[UML DIAGRAMS - Lucidchart](https://lucid.app/lucidchart/invitations/accept/inv_2ca84679-3c94-47bf-bb54-4010a8384a1b)_
+### _[UML DIAGRAMS - Lucidchart](https://lucid.app/lucidchart/059405a8-267f-4812-8d27-b1f915d665cd/edit?page=w0hvd~A1HYwl#)_
 
 ![image](https://github.com/IngSW-unipv/Progetto-F21/blob/main/Images/UML/ClassDiagram.png)
