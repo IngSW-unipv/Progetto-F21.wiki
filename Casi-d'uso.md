@@ -5,12 +5,12 @@
 - **Attore primario**: Spettatore
 - **Parti interessate**:
     - *Spettatore*: Ha interesse a consultare la programmazione dei film.
-    - *Cinema*: Ha interesse a mostrare i film che proietta, cosicché si possano raggiungere profitti dalla vendita di biglietti online.
+    - *Cinema*: Ha interesse a mostrare i film che proietta, in modo da attirare spettatori che acquistino biglietti.
 - **Garanzia di successo**: Viene mostrato l'elenco dei film che il cinema proietterà.
 - **Scenario principale di successo**: Lo spettatore:
-    1. Entra nel sito web.
-    1. Seleziona la sezione del sito in cui sono mostrati tutti i film di cui il film dispone e le loro relative proiezioni nelle sale, nelle diverse sale.
-- **Requisiti speciali**: Il sito web deve essere accessibile tramite le più recenti versioni dei browser principali sul mercato.
+    1. Entra nel sito web. La home page contiene le proiezioni in programma per il periodo previsto dal cinema con uno stralcio della sinossi del film.
+    1. Se lo spettatore è interessato ad avere più dettagli sui film, clicca sul film di cui vuole sapere di più. La pagina a cui viene portato è la sceda del film nel dettaglio che contiene la sinossi completa, il cast, la regia, il minutaggio, la valutazione su 5 stelle del film e le proiezioni che sono programmate per il film selezionato.
+- **Requisiti speciali**: Il sito web deve essere accessibile tramite browser o tramite interfaccia testuale.
 - **Frequenza di ripetizione**: A richiesta degli spettatori del cinema.
 
 
@@ -18,7 +18,7 @@
 
 ## UC2: Gestione della programmazione da parte del cinema
 
-La procedura di programmazione delle proiezioni è un operazione settimanale. L'amministratore del cinema può definire con un file di testo una nuova programmazione di proiezioni che copre una settimana.
+La procedura di programmazione delle proiezioni è un operazione settimanale. Il gestore delle proiezioni del cinema può accedere alla programmazione corrente del cinema tramite interfaccia testuale e da li aggiungere, togliere film o proiezioni per film.
 
 ***
 
@@ -42,16 +42,15 @@ La procedura di programmazione delle proiezioni è un operazione settimanale. L'
     1. Autorizza il pagamento.
     1. Ottiene il biglietto e la relativa ricevuta di avvenuto pagamento.
 - **Scenari alternativi**:
-    1. [UNIMPLEMENTED] Se lo spettatore (o gli spettatori) non ha (hanno) un'età permessa per poter visionare quello specifico film, viene generato un messaggio di errore e impedito l'acquisto.
-    1. Se la fascia oraria selezionata dallo spettatore non ha posti liberi viene generato un messaggio di errore e viene impedito l'acquisto.
-    1. Se almeno uno dei posti prenotati è stato già acquistato da un altro spettatore contemporaneamente alla fase di scelta dello spettatore corrente viene generato un messaggio di errore e viene impedito l'acquisto.
+    1. Se la fascia oraria selezionata dallo spettatore non ha posti liberi lo spettatore non ha modo di prenotare nessun posto, quindi le uniche opzioni che ha sono quelle di cambiare proiezione (che sia solo la data o anche il film) oppure di non comprare nulla e uscire dal sistema.
+    1. Se almeno uno dei posti prenotati è stato già acquistato da un altro spettatore contemporaneamente alla fase di scelta dello spettatore corrente viene generato un messaggio di errore, viene impedito l'acquisto e lo spettatore viene rimandato alla scelta dei posti in modo che possa selezionarne di altri.
     1. Se la transazione di pagamento non va a buon fine lo spettatore viene informato e l'acquisto viene annullato.
 - **Requisiti speciali**: Il sito web deve essere accessibile tramite le più recenti versioni dei browser principali sul mercato.
 - **Varianti tecnologiche e dei dati**: Il sito web fornisce allo spettatore il biglietto e la relativa ricevuta in formato PDF.
 - **Frequenza di ripetizione**: A richiesta degli spettatori del cinema.
 - **Varie**: Funzionalità aggiuntive estese:
     1. Identificazione automatica del posto o dell'insieme di posti da prenotare (basandosi sulle preferenze dello spettatore, su algoritmi di gestione della frammentazione dei posti in sala...).
-    1. Differenti tipi di posto in sala (normale, premium...).
+    1. Differenti tipi di posto in sala (normale, premium).
     1. Sconti (per fasce di età, gruppi...).
 
 ***
