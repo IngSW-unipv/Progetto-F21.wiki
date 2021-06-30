@@ -5,7 +5,8 @@
 * **GreatNorthernAccounting**: offre un servizio di pagamento digitale;
 * **Report**: resoconto della prenotazione della proiezione, nel formato pdf;
 * **Discount**: sconto sul prezzo del singolo biglietto. Tre tipi di sconto in base: età, data e numero di posti prenotati;
-* **Coupon**: detrazione dal totale della prenotazione, dell'importo definito nel coupon stesso.
+* **Coupon**: detrazione dal totale della prenotazione, dell'importo definito nel coupon stesso;
+* **Locandina**: immagine del film.
 
 
 ***
