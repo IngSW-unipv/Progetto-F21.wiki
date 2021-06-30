@@ -35,23 +35,30 @@ Essi si dividono in tre categorie:
 
 * Generare un PDF contenete le informazioni inerenti la prenotazione (conferma pagamento ed informazioni proiezione film selezionata) che non sia di dimensioni troppo eccessive (nell'ordine di qualche MByte al massimo);
 * L'email con le informazioni inerenti l'avvenuto pagamento e l'informazione della proiezione selezionata deve arrivare al diretto interessato (lo spettatore che ha prenotato), entro al massimo 30 minuti;
-* Il sistema deve garantire una persistenza delle informazioni inerenti le prenotazioni, in alcuni casi specifici (ad esempio se due persone stanno prenotando contemporaneamente, o se per qualche altro motivo la transazione dovesse fallire);
-* Il sistema deve garantire e verificare che le transazioni vadano a buon fine, prima di generare la ricevuta e inviare l'email.
+* Il sistema deve garantire una persistenza delle informazioni inerenti le prenotazioni, in alcuni casi specifici (ad esempio se due persone stanno prenotando contemporaneamente, o se per qualche altro motivo la transazione dovesse fallire).
+<!-- (NON SONO REALMENTE IMPLEMENTATI) * Il sistema deve garantire e verificare che le transazioni vadano a buon fine, prima di generare la ricevuta e inviare l'email.
 * Implementazione di uno strato di sicurezza che:
    * non consenta l'inserimento di chiavi di identificazione dell'utente che siano troppo minimali/basilari.
    * non consenta che utenti possano ricavare informazioni degli altri utenti.
    * consenta di gestire il pagamento con doppia autenticazione (generalmente avviene tramite telefono/email).
+-->
 
 > ### _2.2 Requisiti organizzativi:_
 
 * Sviluppo di una piattaforma _web based_ che consenta di gestire tutte le operazioni descritte nella parte dei requisiti funzionali (questa piattaforma deve poter funzionare sulle versioni più recenti dei principali         browser, es: chrome, safari, firefox, ecc...);
-* "Comunicazione" con i maggiori gestori dei diversi possibili circuiti di pagamento, che lo spettatore può selezionare come metodi di pagamento, al momento dell'acquisto del/dei biglietto/i (es: Nexi, Mastercard, ecc...); 
 * Sviluppo di un DB che consenta di immagazzinare tutte le informazioni che servono al sistema, per garantire un servizio efficiente;
-* Sfruttare il servizio di posta elettronica (SMTP) per poter inviare una email allo spettatore, contenente la ricevuta dell'avvenuto pagamento e le informazioni relative al suo biglietto.
+* Sfruttare il servizio di posta elettronica (SMTP) per poter inviare una email allo spettatore, contenente la ricevuta dell'avvenuto pagamento e le informazioni relative al suo biglietto;
+* Sfruttare Jetty come strumento di comunicazione client/server HTTP; 
+* Linguaggi usati: JAVA, HTML, CSS, JAVASCRIPT;
+* La documentazione e il codice del progetto sono implementati sulla piattaforma di GitHub.
+<!--(NE USIAMO SOLO UNO NOI, SENZA DARE LA POSSIBILITA DI SCELTA)* "Comunicazione" con i maggiori gestori dei diversi possibili circuiti di pagamento, che lo spettatore può selezionare come metodi di pagamento, al momento dell'acquisto del/dei biglietto/i (es: Nexi, Mastercard, ecc...); 
+-->
+
 
 > ### _2.3 Requisiti esterni:_
-* Gestione del pagamento online con doppia autenticazione: 
+<!--*(NON USATA) Gestione del pagamento online con doppia autenticazione: 
    * https://www.agendadigitale.eu/cittadinanza-digitale/pagamenti-digitali/pagamento-online-con-doppia-autenticazione-tutto-quello-che-ce-da-sapere/
+-->
 * Copyright ( può ricorre qualora si inserissero loghi/immagini all'interno della GUI, o in altri casi)
    * https://www.altalex.com/guide/copyright
 
@@ -66,5 +73,11 @@ Derivano dal dominio applicativo
 
 Sono spesso requisiti specialistici e per essere compresi potrebbero richiedere una formazione specifica nel dominio di riferimento (es. finanziario, aeronautico...)
 --> 
+
+* Dimensione della locandina prefissata.
+
+<!-- (POTREBBERO ESSERCENE ALTRI DOVUTI ALLO STANDARD USATO PER INSERIRE I DATI NEL DB)
+-->
+
 
 ***
