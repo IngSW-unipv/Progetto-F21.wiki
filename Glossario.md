@@ -1,10 +1,12 @@
-## ATTORI DEL SISTEMA
+## TERMINI DEL SISTEMA
 
-* **Spettatore**: è interessato a visionare le informazioni sui film attualmente in proiezione nel cinema ed eventualmente a comprare biglietti singoli o di gruppo;
-* **Amministratore**: si occupa della gestione delle sale sia nella disposizione dei posti che nella decisione delle proiezioni di film;
-* **Impiegato**: si occupa di fornire biglietti allo spettatore, qualora quest'ultimo prenoti il biglietto _"in presenza"_;
-* **Erogatore online**: si occupa di "fornire" biglietti allo spettatore, qualora quest'ultimo prenoti il biglietto _via web_;
-* **Fisco**: insieme delle strutture amministrative che si occupano della gestione delle entrate di uno Stato (nel caso specifico prenderà una percentuale su ogni biglietto erogato dal sistema).
+* **Spectator**: è interessato a visionare le informazioni sui film attualmente in proiezione nel cinema ed eventualmente a comprare biglietti singoli o di gruppo;
+* **Admin**: si occupa della gestione delle proiezioni di film e degli sconti;
+* **GreatNorthernAccounting**: offre un servizio di pagamento digitale;
+* **Report**: resoconto della prenotazione della proiezione, nel formato pdf;
+* **Discount**: sconto sul prezzo del singolo biglietto. Tre tipi di sconto in base: età, data e numero di posti prenotati;
+* **Coupon**: detrazione dal totale della prenotazione, dell'importo definito nel coupon stesso.
+
 
 ***
 
