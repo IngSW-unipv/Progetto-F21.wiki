@@ -17,7 +17,7 @@ Il sistema deve consentire:
 * Gestione di coupon emessi dal cinema, usabili solo una volta; 
 * L'invio della ricevuta di avvenuto pagamento e del relativo biglietto per certificare la prenotazione del film;
 * Di controllare il biglietto mostrato dallo spettatore, nella data in cui si presenta per visionare il film;
-* Di effettuare controlli sulle date (ovviamente: datetime visione del film >= datetime in cui lo spettatore sta acquistando il biglietto per la visione di quello specifico film);  
+* Di effettuare controlli sulle date (ovviamente: datetime visione del film >= datetime in cui lo spettatore sta acquistando il biglietto per la visione di quello specifico film). 
 
 ***
 
