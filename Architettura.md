@@ -54,14 +54,14 @@ Si compone di 2 elementi principali: reservation e discount.
     - **addSeat()**: consente di aggiungere un posto alla reservation, prima che siano effettivamente occupati tramite la chiamata di **buy()**;
     - **removeSeat()**: consente di rimuovere un posto dalla reservation.  
 
-* **Discount**:  
+* **Discount**: permette di applicare sconti sul prezzo della prenotazione. Per gestire i vari sconti si ricorre al pattern Strategy, di conseguenza avremo un'interfaccia **ReservationDiscountStrategy** con il metodo **getTotal()**. Ci sarà una classe per ogni tipo di sconto (Età, Data, Numero di persone) che attuerà l'interfaccia Strategy e di conseguenza implementerà il metodo **getTotal()** con un apposito algoritmo.    
 
 
 ### Spectator
 Consiste nell'astrazione dello spettatore che effettuerà una prenotazione per la visione di un film. 
 
 ### Movie
-Consiste nella rappresentazione generica di un film. <!-- ?? -->
+Consiste nella rappresentazione generica di un film. 
 
 ***
 
