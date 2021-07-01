@@ -36,7 +36,15 @@ Tra cui le principali sono (riferendosi al UC3):
 
 ***
 
-## MODEL
+## MODEL  
+### Cinema(Seat,Room)  
+Consiste nella rappresentazione fisica del cinema, composta quindi dalle sale e dai rispettivi posti. Quest'ultimi si diversificano per tipologia (standard, premium). 
+   
+### Payment  
+
+
+
+
 
 
 
@@ -52,5 +60,7 @@ Tra cui le principali sono (riferendosi al UC3):
 ***
 
 ## PERSISTENCE
+
+
 
 ***
