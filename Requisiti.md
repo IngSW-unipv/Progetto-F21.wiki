@@ -71,7 +71,7 @@ Sono spesso requisiti specialistici e per essere compresi potrebbero richiedere 
 --> 
 
 * Dimensione della locandina prefissata;
-* Lunghezza minima variabile del codice coupon emessa dal cinema.
+* Lunghezza minima variabile del codice del coupon emessa dal cinema.
 
 <!-- (POTREBBERO ESSERCENE ALTRI DOVUTI ALLO STANDARD USATO PER INSERIRE I DATI NEL DB)
 -->
