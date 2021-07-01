@@ -17,7 +17,7 @@ Le principali sezioni del progetto sono:
 * **View**: è composta da una interfaccia grafica web-based, e da un'altra testuale. L'utente ha a disposizione entrambe, mentre l'amministratore può operare solamente tramite quella testuale.
 
 
-* **Persistenza**: ...
+* **Persistence**: ...
 
 *** 
 
