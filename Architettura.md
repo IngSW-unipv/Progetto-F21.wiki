@@ -67,11 +67,13 @@ Consiste nella rappresentazione generica di un film.
 
 
 ## VIEW
+### CLI
+* **ADMIN**: permette all'amministratore del cinema di poter effettuare le operazioni base principali (login, aggiunta/rimozione proiezioni, modifica sconti applicati). Il metodo principale è **insertNewProjections()**. Quest'ultimo permette all'amministratore di svolgere il compito più importante, ovvero aggiungere una proiezione. Nel caso voglia rimuovere una proiezione, si appoggerà al metodo **removeProjections()**.
 
+* **USER**: permette allo spettatore di poter : visualizzare i film attualmente proiettati, visualizzare le proiezioni dei film, selezionare i posti per la prenotazione, inserire dati personali e della propria carta di credito, pagare (usufruendo di eventuali sconti) e ricevere l'email di conferma della avvenuta prenotazione con in allegato il resoconto della prenotazione.
 
-
-
-
+### WEBGUI
+Permette di replicare le medesime azioni svolte dall'User della CLI, tramite un'interfaccia web grafica. <!-- Spiegare qualche metodo --> 
 
 ***
 
