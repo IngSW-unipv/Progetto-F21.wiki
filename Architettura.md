@@ -46,7 +46,7 @@ Consiste nella rappresentazione della proiezione e dei posti della sala per ogni
 * **freeSeat()**: permette di liberare un determinato posto.  
 
 ### Reservation
-Si compone di 2 elementi principali: la reservation e discount.  
+Si compone di 2 elementi principali: reservation e discount.  
 
 * **Reservation**: rappresenta la vera e propria prenotazione. Se non fosse per il cinema sarebbe lei la classe regina. Contiene metodi importanti come:  
  
