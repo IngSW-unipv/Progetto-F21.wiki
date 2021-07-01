@@ -4,7 +4,6 @@ Le principali sezioni del progetto sono:
 
 * **Controller**: Contiene tutti i metodi necessari per garantire l'indipendenza tra la logica di dominio e l'interfaccia grafica/testuale.
 
-
 * **Model**: contiene tutta la logica di dominio. In particolare si suddivide in 6 sotto-sezioni:  
             - Cinema (Seat,Room);  
             - Payment;  
@@ -13,9 +12,7 @@ Le principali sezioni del progetto sono:
             - Spectator;  
             - Movie.
 
-
 * **View**: è composta da una interfaccia grafica web-based, e da un'altra testuale. L'utente ha a disposizione entrambe, mentre l'amministratore può operare solamente tramite quella testuale.
-
 
 * **Persistence**: ...
 
@@ -37,19 +34,38 @@ Tra cui le principali sono (riferendosi al UC3):
 ***
 
 ## MODEL  
-### Cinema(Seat,Room)  
+### Cinema(PhysicalSeat,Room)  
 Consiste nella rappresentazione fisica del cinema, composta quindi dalle sale e dai rispettivi posti. Quest'ultimi si diversificano per tipologia (standard, premium). 
    
 ### Payment  
+Per implementare i pagamenti ci siamo appoggiati al pattern Adapter. In questo modo tramite l'interfaccia **PaymentAdapter**, è possibile gestire forme di pagamento digitali eterogenee. Il metodo di pagamento da noi implementato è **GreatNorthernAccounting**. Quest'ultimo implementerà l'interfaccia **PaymentAdapter**, la quale gli fornirà il metodo (**pay()**) necessario per poter gestire il pagamento. 
+
+### Projection
+Consiste nella rappresentazione della proiezione e dei posti della sala per ogni specifica proiezione (**ProjectionSeat**). In questo modo potremmo fare una distinzione tra i posti liberi e i posti occupati. Tra i metodi più importanti abbiamo quelli che riguardano l'occupazione/liberazione dei posti di una specifica proiezioni. Nello specifico:  
+* **takeSeat()**: permette di occupare un determinato posto; 
+* **freeSeat()**: permette di liberare un determinato posto.  
+
+### Reservation
+Si compone di 2 elementi principali: la reservation e gli sconti.  
+
+* **Reservation**: rappresenta la vera e propria prenotazione. Se non fosse per il cinema sarebbe lei la classe regina. Contiene metodi importanti come:  
+ 
+    - **buy()**: consente di occupare effettivamente i posti scelti e di pagare la prenotazione;
+    - **addSeat()**: consente di aggiungere un posto alla reservation, prima che siano effettivamente occupati tramite la chiamata di **buy()**;
+    - **removeSeat()**: consente di rimuovere un posto dalla reservation.  
+
+* **Sconti**:  
 
 
+### Spectator
+Consiste nell'astrazione dello spettatore che effettuerà una prenotazione per la visione di un film. 
 
-
-
-
-
+### Movie
+Consiste nella rappresentazione generica di un film. <!-- ?? -->
 
 ***
+
+
 ## VIEW
 
 
