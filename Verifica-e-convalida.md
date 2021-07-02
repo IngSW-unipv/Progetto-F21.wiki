@@ -13,7 +13,6 @@ I test effettuati sono:
 * **testPrices()**: controllo prezzi applicando lo sconto per età (si può testare gli altri tipi di sconto implementati);
 * **testRoomSeatNotExists()**: controllo validità posto selezionato;
 * **testOnOtherSpectatorInfo()**: controllo coerenza numero posti occupati rispetto al numero di persone (con età idonea ad usufruire dello sconto) dichiarate nella prenotazione;
-* **testCreateReport()**: controllo creazione report;
 * **testSendEmail()**: controllo invio email.
 
 
