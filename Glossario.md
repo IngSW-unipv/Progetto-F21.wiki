@@ -1,22 +1,12 @@
-## TERMINI DEL SISTEMA
+## NOMI SPECIFICI UTILIZZATI ALL'INTERNO DEL PROGETTO
 
-* **Spectator**: è interessato a visionare le informazioni sui film attualmente in proiezione nel cinema ed eventualmente a comprare biglietti singoli o di gruppo;
-* **Admin**: si occupa della gestione delle proiezioni di film e degli sconti;
-* **GreatNorthernAccounting**: offre un servizio di pagamento digitale;
-* **Report**: resoconto della prenotazione della proiezione, nel formato pdf;
-* **Discount**: sconto sul prezzo del singolo biglietto. Tre tipi di sconto in base: età, data e numero di posti prenotati;
-* **Coupon**: detrazione dal totale della prenotazione, dell'importo definito nel coupon stesso;
-* **Locandina**: immagine del film.
+### Principali termini utilizzati nel progetto, in ordine alfabetico:
 
-
-***
-
-## RUOLI PRESENTI NELLA DESCRIZIONE DI UN FILM
- 
-### TROUPE SET CINEMATOGRAFICO
-
-_Questa sottosezione può essere utile per avere informazioni su alcuni specifici ruoli (ad esempio produttore, regista, ecc...)_.   
-Per avere informazioni più specifiche visitare il seguente PDF: 
-* http://www.marellidudovich.gov.it/old/LEZIONI_AUDIOVIDEO/LA_TROUPE.pdf
-
-***
+* **Amministratore (admin)**: si occupa della gestione delle proiezioni dei film al cinema e della gestione degli sconti;
+* **Carrello**: riepilogo dei costi e degli sconti applicati per una data prenotazione ancora da completare;
+* **Coupon**: ulteriore detrazione (rispetto allo sconto) dal totale della prenotazione dell'importo definito nel coupon stesso. I coupon non sono cumulabili e vengono emessi dal cinema, lo spettatore può inserire un codice coupon al momento dell'acquisto e questo verrà applicato al carrello;
+* **Great Northern Accounting**: società che offre un servizio di transazioni digitali per i pagamenti (nel progetto è il modello di un'ipotetica API di pagamento reale);
+* **Locandina**: immagine pubblicitaria di ogni film;
+* **Ricevuta (report)**: resoconto della prenotazione di uno spettatore per una specifica proiezione, inviata per e-mail allo spettatore stesso nel formato PDF;
+* **Sconto (discount)**: sconto sul prezzo del singolo biglietto acquistato, applicato dal cinema senza la necessità che lo spettatore inserisca dei codici sconto. Esistono tre tipi di sconto: in base all'età degli spettatori, alla data di proiezione e al numero di posti prenotati in un'unica prenotazione;
+* **Spettatore**: è interessato a visionare le informazioni sui film attualmente in proiezione nel cinema ed eventualmente a comprare biglietti singoli o di gruppo (per maggiori informazioni riguardo alle possibilità date dall'applicazione agli spettatori si vedano i [[Requisiti]] e i [[Casi d'uso]]).
