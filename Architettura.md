@@ -97,7 +97,7 @@ Ovviamente anche le sale del cinema dovranno essere presenti su una base dati, i
 
 ### Movie
 Qui sono contenute tutte le informazioni sui film che sono stati "proposti" dal cinema stesso (titolo, descrizione, generi, cast, direttori,...).
-Chiaramente non sarà l'admin a dover gestire l'inserimento dei singoli film all'interno della base dati ma si potrebbero utilizzare tecniche più raffinate per prendere informazioni da fonti esterne, ad esempio altri sitiweb, di conseguenza automatizzare la collezione dei dati (tecniche di [ETL](https://www.talend.com/resources/what-is-etl/) ad esempio). 
+Chiaramente non sarà l'admin a dover gestire l'inserimento dei singoli film all'interno della base dati, ma si potrebbero utilizzare tecniche più raffinate per prendere informazioni da fonti esterne, ad esempio altri sitiweb, di conseguenza automatizzare la collezione dei dati (tecniche di [ETL](https://www.talend.com/resources/what-is-etl/) ad esempio). 
 
 ### Projection
 Collezione contenente tutte le proiezioni che il cinema ha già effettuato, sta effettuando o dovrà effettuare.
