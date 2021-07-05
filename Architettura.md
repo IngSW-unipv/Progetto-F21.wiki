@@ -88,11 +88,11 @@ Grazie alla persistenza, come ben noto, è possibile il mantenimento delle infor
 Permette la gestione di un insieme di funzionalità specifiche (utili all'utente, all'amministratore o entrambi).
 Qui sono riportate tutte le varie tabelle, una breve descrizione per ognuna di esse dei loro attributi e relative funzionalità esposte, dello schema entità-relazioni del database realizzato.
 
-### Cinema
+### Cinema
 Comprende tutte le informazioni inerenti al cinema (location, email, nome del cinema, strategia di sconto attiva,...). 
 Consente inoltre all'amministratore di poter cambiare la strategia di sconto applicata sulle nuove prenotazioni e di poter gestire il login dell'amministratore, in modo tale che nessun altro possa accedere alle funzionalità ad egli riservate. 
 
-### Room
+### Room
 Ovviamente anche le sale del cinema dovranno essere presenti su una base dati, in modo tale da poter indicare nelle proiezioni in che sala verrà proiettato il film e di poter gestire la disposizione (numero di file e di posti per fila) dei posti della sala stessa.
 
 ### Movie
@@ -107,7 +107,7 @@ Questa parte è fondamentale per poter permettere, tra le altre cose, agli utent
 Contiene le informazioni sui posti occupati della specifica prenotazione, della relativa proiezione. 
 Ciò consente di evitare che si possa riservare a due utenti diversi lo stesso posto, ovviamente alla stessa proiezione.
 
-### Reservation
+### Reservation
 Contiene tutte le informazioni sulle prenotazioni effettuate dagli utenti stessi: posti riservati, nome, cognome ed email dell'utente che ha effettuato la prenotazione, sconto applicato, coupon applicato (opzionale), ecc.  
 
 ### Discount
