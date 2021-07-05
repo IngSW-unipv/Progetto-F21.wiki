@@ -84,9 +84,11 @@ Permette di replicare le medesime azioni svolte dall'User della CLI, tramite un'
 ***
 
 ## PERSISTENCE
-Grazie alla persistenza, come ben noto, è possibile il mantenimento delle informazioni a lungo termine.
-Permette la gestione di un insieme di funzionalità specifiche (utili all'utente, all'amministratore o entrambi).
-Qui sono riportate tutte le varie tabelle, una breve descrizione per ognuna di esse dei loro attributi e relative funzionalità esposte, dello schema entità-relazioni del database realizzato.
+Grazie alla persistenza, è possibile il mantenimento delle informazioni a lungo termine e la gestione di un insieme di funzionalità specifiche (utili all'utente, all'amministratore o entrambi). Il database utilizzato è un database relazionale SQLite il cui diagramma Entity-Relationship è il seguente.
+
+![IMAGE](https://github.com/IngSW-unipv/Progetto-F21/blob/main/images/EntityRelationship/Progetto-F21.png)
+
+Di seguito sono riportate le tabelle ciascuna con una breve descrizione.
 
 ### Cinema
 Comprende tutte le informazioni inerenti al cinema (location, email, nome del cinema, strategia di sconto attiva,...). 
