@@ -14,7 +14,10 @@ Le principali sezioni del progetto sono:
 
 * **View**: è composta da una interfaccia grafica web-based, e da un'altra testuale. L'utente ha a disposizione entrambe, mentre l'amministratore può operare solamente tramite quella testuale.
 
-* **Persistence**: ...
+* **Persistence**: contiene la logica utile per interfacciarsi al database comprendente tutte le informazioni del cinema (proiezioni, film, coupon, sconti, informazioni sul cinema, strategia di sconto applicata, prenotazioni,...). Consente di effettuare la manipolazione dei dati (talvolta in lettura, altre in scrittura). 
+Chiaramente molti metodi saranno esposti solamente agli utenti, altri all'amministratore. 
+Come pattern architetturale per gestire questo scopo è stato utilizzato il DAO (Data Access Object).
+     - Singleton esposti: PersistenceFacade
 
 *** 
 
@@ -81,7 +84,36 @@ Permette di replicare le medesime azioni svolte dall'User della CLI, tramite un'
 ***
 
 ## PERSISTENCE
+Grazie alla persistenza, come ben noto, è possibile il mantenimento delle informazioni a lungo termine.
+Permette la gestione di un insieme di funzionalità specifiche (utili all'utente, all'amministratore o entrambi).
+Qui sono riportate tutte le varie tabelle, una breve descrizione per ognuna di esse dei loro attributi e relative funzionalità esposte, dello schema entità-relazioni del database realizzato.
 
+### Cinema
+Comprende tutte le informazioni inerenti al cinema (location, email, nome del cinema, strategia di sconto attiva,...). 
+Consente inoltre all'amministratore di poter cambiare la strategia di sconto applicata sulle nuove prenotazioni e di poter gestire il login dell'amministratore, in modo tale che nessun altro possa accedere alle funzionalità ad egli riservate. 
 
+### Room
+Ovviamente anche le sale del cinema dovranno essere presenti su una base dati, in modo tale da poter indicare nelle proiezioni in che sala verrà proiettato il film e di poter gestire la disposizione (numero di file e di posti per fila) dei posti della sala stessa.
+
+### Movie
+Qui sono contenute tutte le informazioni sui film che sono stati "proposti" dal cinema stesso (titolo, descrizione, generi, cast, direttori,...).
+Chiaramente non sarà l'admin a dover gestire l'inserimento dei singoli film all'interno della base dati ma si potrebbero utilizzare tecniche più raffinate per prendere informazioni da fonti esterne, ad esempio altri sitiweb, di conseguenza automatizzare la collezione dei dati (tecniche di [ETL](https://www.talend.com/resources/what-is-etl/) ad esempio). 
+
+### Projection
+Collezione contenente tutte le proiezioni che il cinema ha già effettuato, sta effettuando o dovrà effettuare.
+Questa parte è fondamentale per poter permettere, tra le altre cose, agli utenti di poter vedere le proiezioni attualmente disponibili ed accedere alle loro informazioni (ad esempio il prezzo), mentre all'amministratore di gestire l'inserimento o la rimozione di proiezioni specifiche.
+
+### OccupiedSeat
+Contiene le informazioni sui posti occupati della specifica prenotazione, della relativa proiezione. 
+Ciò consente di evitare che si possa riservare a due utenti diversi lo stesso posto, ovviamente alla stessa proiezione.
+
+### Reservation
+Contiene tutte le informazioni sulle prenotazioni effettuate dagli utenti stessi: posti riservati, nome, cognome ed email dell'utente che ha effettuato la prenotazione, sconto applicato, coupon applicato (opzionale), ecc.  
+
+### Discount
+Informazioni su tutti gli sconti che il cinema può utilizzare (età, numero di persone e giornate) e i relativi attributi (tipo di sconto, percentuale,...). 
+
+### Coupon
+Permette di gestire i coupon monouso emessi dal cinema stesso. Ovviamente ogni coupon avrà il suo codice che lo renderà univoco e distinguibile.    
 
 ***
