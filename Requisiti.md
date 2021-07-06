@@ -17,6 +17,8 @@ Il sistema deve consentire:
 * L'invio via mail della conferma di avvenuta prenotazione e dei relativi biglietti.
 * Di mostrare spettacoli futuri.
 * Di non permettere pagamenti con carte scadute.
+* Al gestore di programmare le proiezioni eliminando quelle già esistenti o creandone di nuove.
+* Al gestore di poter decidere quali sconti verranno gestiti dal cinema per future prenotazioni.
 
 ***
 
