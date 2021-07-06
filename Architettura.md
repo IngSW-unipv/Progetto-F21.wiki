@@ -1,23 +1,14 @@
 ## STRUTTURA PROGETTO
 
-Le principali sezioni del progetto sono:
+Le principali moduli del progetto sono:
 
-* **Controller**: Contiene tutti i metodi necessari per garantire l'indipendenza tra la logica di dominio e l'interfaccia grafica/testuale.
+* **Controller**: contiene tutti i metodi necessari per garantire l'indipendenza tra la logica di dominio e l'interfaccia grafica e testuale.
 
-* **Model**: contiene tutta la logica di dominio. In particolare si suddivide in 6 sotto-sezioni:  
-            - Seat & Room;  
-            - Payment;  
-            - Projection;  
-            - Reservation;  
-            - Spectator;  
-            - Movie.
+* **Model**: contiene tutta la logica di dominio.
 
-* **View**: è composta da una interfaccia grafica web-based, e da un'altra testuale. L'utente ha a disposizione entrambe, mentre l'amministratore può operare solamente tramite quella testuale.
+* **View**: interfaccia lo spettatore e il gestore del cinema con il sistema. È composta da una interfaccia grafica web, e da un'altra testuale. Lo spettatore ha a disposizione entrambe, mentre il gestore può operare solamente tramite quella testuale.
 
-* **Persistence**: contiene la logica utile per interfacciarsi al database comprendente tutte le informazioni del cinema (proiezioni, film, coupon, sconti, informazioni sul cinema, strategia di sconto applicata, prenotazioni,...). Consente di effettuare la manipolazione dei dati (talvolta in lettura, altre in scrittura). 
-Chiaramente molti metodi saranno esposti solamente agli utenti, altri all'amministratore. 
-Come pattern architetturale per gestire questo scopo è stato utilizzato il [DAO](https://www.tutorialspoint.com/design_pattern/data_access_object_pattern.htm) (Data Access Object).    
-             - Singleton esposti: PersistenceFacade
+* **Persistence**: contiene la logica utile per interfacciarsi al database che memorizza tutte le informazioni gestite dal sistema. Per gestire le interazioni col database è stato utilizzato il pattern [DAO](https://www.tutorialspoint.com/design_pattern/data_access_object_pattern.htm) (Data Access Object).
 
 *** 
 
