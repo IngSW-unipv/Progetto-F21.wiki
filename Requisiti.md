@@ -5,9 +5,9 @@ Definizioni di servizi che il sistema deve fornire. Indicano come il sistema dov
 --> 
 
 Il sistema deve consentire:
-* Allo spettatore della visualizzazione della programmazione dei film nelle diverse sale.
-* Allo spettatore della visualizzazione degli spettacoli di un determinato film.
-* Allo spettatore della visualizzazione interessato nel prenotare dei posti per una proiezione dei posti disponibili.
+* Allo spettatore la visualizzazione della programmazione dei film nelle diverse sale.
+* Allo spettatore la visualizzazione degli spettacoli di un determinato film.
+* Allo spettatore la visualizzazione interessato nel prenotare dei posti per una proiezione dei posti disponibili.
 * La prenotazione allo spettatore dei posti a una determinata proiezione.
 * La gestione di eventuali problematiche che si possono verificare al momento dell'acquisto del biglietto.
 * La possibilità di poter prenotare più posti per una determinata proiezione contemporaneamente.
