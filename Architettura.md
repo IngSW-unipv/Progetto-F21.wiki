@@ -91,31 +91,28 @@ Grazie alla persistenza, è possibile il mantenimento delle informazioni a lungo
 Di seguito sono riportate le tabelle ciascuna con una breve descrizione.
 
 ### Cinema
-Comprende tutte le informazioni inerenti al cinema (location, email, nome del cinema, strategia di sconto attiva,...). 
-Consente inoltre all'amministratore di poter cambiare la strategia di sconto applicata sulle nuove prenotazioni e di poter gestire il login dell'amministratore, in modo tale che nessun altro possa accedere alle funzionalità ad egli riservate. 
+Contiene tutte le informazioni generali sul cinema (nome del cinema, mail del cinema, città, CAP, sconto attivo) e sul gestore del cinema (password di login nel sistema, password della mail del cinema) necessarie nella fase di login. Sono informazioni che è necessario immagazzinare, ma che non si collegano in modo diretto ai dati che gestisce il sistema, quindi nel diagramma ER non compare.
 
 ### Room
-Ovviamente anche le sale del cinema dovranno essere presenti su una base dati, in modo tale da poter indicare nelle proiezioni in che sala verrà proiettato il film e di poter gestire la disposizione (numero di file e di posti per fila) dei posti della sala stessa.
+Contiene le informazioni sulle sale di proiezioni (numero della sala, numero di file e numero di posti per fila), in modo tale da poter indicare nelle proiezioni in che sala verrà proiettato il film e di poter gestire la disposizione dei posti della sala.
 
 ### Movie
-Qui sono contenute tutte le informazioni sui film che sono stati "proposti" dal cinema stesso (titolo, descrizione, generi, cast, direttori,...).
-Chiaramente non sarà l'admin a dover gestire l'inserimento dei singoli film all'interno della base dati, ma si potrebbero utilizzare tecniche più raffinate per prendere informazioni da fonti esterne, ad esempio altri sitiweb, di conseguenza automatizzare la collezione dei dati (tecniche di [ETL](https://www.talend.com/resources/what-is-etl/) ad esempio). 
+Contiene tutte le informazioni sui film che sono stati proposti dal cinema (titolo, descrizione, generi, cast, direttori, valutazione) e le informazioni riguardanti la locandina (l'URL della locandina che deve essere presente all'interno delle directory del sistema) e l'URL del trailer.
 
 ### Projection
-Collezione contenente tutte le proiezioni che il cinema ha già effettuato, sta effettuando o dovrà effettuare.
-Questa parte è fondamentale per poter permettere, tra le altre cose, agli utenti di poter vedere le proiezioni attualmente disponibili ed accedere alle loro informazioni (ad esempio il prezzo), mentre all'amministratore di gestire l'inserimento o la rimozione di proiezioni specifiche.
-
-### OccupiedSeat
-Contiene le informazioni sui posti occupati della specifica prenotazione, della relativa proiezione. 
-Ciò consente di evitare che si possa riservare a due utenti diversi lo stesso posto, ovviamente alla stessa proiezione.
+Contiene le informazioni sulle proiezioni che il cinema ha effettuato o che deve effettuare. Questa parte è fondamentale per poter permettere agli utenti di poter vedere le proiezioni attualmente disponibili ed accedere alle loro informazioni (prezzo, data e ora per cui è programmata), mentre all'amministratore di gestire l'inserimento o la rimozione di proiezioni specifiche.
 
 ### Reservation
-Contiene tutte le informazioni sulle prenotazioni effettuate dagli utenti stessi: posti riservati, nome, cognome ed email dell'utente che ha effettuato la prenotazione, sconto applicato, coupon applicato (opzionale), ecc.  
+Contiene tutte le informazioni sulle prenotazioni effettuate dagli utenti: nome, cognome, email e numero della carta usata nel pagamento dell'utente che ha effettuato la prenotazione. Vengono poi memorizzate le informazioni riguardanti gli sconti applicati sulla singola prenotazione, quindi la tipologia, e le informazioni sull'applicazione del tipo di sconto (numero di persone sotto con un età tale da poter applicare lo sconto o numero di biglietti acquistati) e sul coupon applicato se lo spettatore ne ha inserito uno. 
+
+### OccupiedSeat
+Contiene le informazioni sui posti occupati da ogni prenotazione per ciascuna proiezione.
 
 ### Discount
-Informazioni su tutti gli sconti che il cinema può utilizzare (età, numero di persone e giornate) e i relativi attributi (tipo di sconto, percentuale,...). 
+Contiene le informazioni sulle condizioni di applicabilità degli sconti e sulla percentuale di sconto applicata. La tabella riunisce tutte e tre le tipologie di sconto identificate nel diagramma ER con campi che possono aver valore nullo a seconda della tipologia di sconto a cui si fa riferimento. 
+Per lo sconto sull'età si memorizzano le età al di sotto e al di sopra delle quali possono essere applicati gli sconti. Per lo sconto relativo al numero di biglietti comprati si memorizzano il numero di biglietti minimi sopra il quale può essere applicato lo sconto. Per lo sconto basato sul giorno della proiezione si memorizzano i vari giorni in cui sono attivi gli sconti.
 
 ### Coupon
-Permette di gestire i coupon monouso emessi dal cinema stesso. Ovviamente ogni coupon avrà il suo codice che lo renderà univoco e distinguibile.    
+Contiene le informazioni riguardanti i coupon. I coupon sono degli sconti monouso caratterizzati da un codice promozionale, quindi le informazioni mantenute sono il codice promozionale, l'ammontare dello sconto e un flag che indica il fatto che un coupon sia stato o meno utilizzato.    
 
 ***
