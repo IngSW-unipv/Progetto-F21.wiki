@@ -69,7 +69,7 @@ Consiste nella modellizzazione di un film di tutte le i suoi attributi: titolo, 
 * **Lato spettatore**: permette allo spettatore di visualizzare i film attualmente proiettati, visualizzare le proiezioni dei film, selezionare i posti per la prenotazione, inserire dati personali e della propria carta di credito, pagare usufruendo di eventuali sconti e in seguito ricevere l'email di conferma della avvenuta prenotazione con in allegato i biglietti della proiezione.
 
 ### Web Graphic User Interface
-Permette di replicare le medesime azioni svolte dallo spettatore della CLI, tramite un'interfaccia web grafica.
+Permette di eseguire le stesse azioni svolte dallo spettatore dalla command line interface tramite un'interfaccia grafica web.
 
 ***
 
