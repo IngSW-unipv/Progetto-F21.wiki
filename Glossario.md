@@ -1,7 +1,3 @@
-## NOMI SPECIFICI UTILIZZATI ALL'INTERNO DEL PROGETTO
-
-### Principali termini utilizzati nel progetto, in ordine alfabetico:
-
 * **Spettatore**: è interessato a visualizzare le informazioni sui film in programmazione nel cinema ed eventualmente a comprare biglietti (per maggiori informazioni riguardo alle possibilità date dall'applicazione agli spettatori si vedano i [[Requisiti]] e i [[Casi d'uso]]).
 * **Gestore del cinema**: si occupa della gestione delle proiezioni dei film al cinema e della gestione degli sconti.
 * **Carrello**: riepilogo dei costi e degli sconti applicati per una data prenotazione ancora da completare.
