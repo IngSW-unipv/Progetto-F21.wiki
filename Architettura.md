@@ -16,8 +16,8 @@ Le principali sezioni del progetto sono:
 
 * **Persistence**: contiene la logica utile per interfacciarsi al database comprendente tutte le informazioni del cinema (proiezioni, film, coupon, sconti, informazioni sul cinema, strategia di sconto applicata, prenotazioni,...). Consente di effettuare la manipolazione dei dati (talvolta in lettura, altre in scrittura). 
 Chiaramente molti metodi saranno esposti solamente agli utenti, altri all'amministratore. 
-Come pattern architetturale per gestire questo scopo è stato utilizzato il [DAO](https://www.tutorialspoint.com/design_pattern/data_access_object_pattern.htm) (Data Access Object).
-     - Singleton esposti: PersistenceFacade
+Come pattern architetturale per gestire questo scopo è stato utilizzato il [DAO](https://www.tutorialspoint.com/design_pattern/data_access_object_pattern.htm) (Data Access Object).    
+             - Singleton esposti: PersistenceFacade
 
 *** 
 
