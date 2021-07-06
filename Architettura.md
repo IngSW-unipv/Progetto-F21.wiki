@@ -3,11 +3,8 @@
 I principali moduli del progetto sono:
 
 * **Controller**: contiene tutti i metodi necessari per garantire l'indipendenza tra la logica di dominio e l'interfaccia grafica e testuale.
-
 * **Model**: contiene tutta la logica di dominio.
-
 * **View**: interfaccia lo spettatore e il gestore del cinema con il sistema. È composta da una interfaccia grafica web, e da un'altra testuale. Lo spettatore ha a disposizione entrambe, mentre il gestore può operare solamente tramite quella testuale.
-
 * **Persistence**: contiene la logica utile per interfacciarsi al database che memorizza tutte le informazioni gestite dal sistema. Per gestire le interazioni col database è stato utilizzato il pattern DAO (Data Access Object).
 
 *** 
