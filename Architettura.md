@@ -1,6 +1,6 @@
 ## STRUTTURA PROGETTO
 
-Le principali moduli del progetto sono:
+I principali moduli del progetto sono:
 
 * **Controller**: contiene tutti i metodi necessari per garantire l'indipendenza tra la logica di dominio e l'interfaccia grafica e testuale.
 
