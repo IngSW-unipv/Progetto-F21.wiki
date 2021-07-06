@@ -8,7 +8,7 @@ Le principali moduli del progetto sono:
 
 * **View**: interfaccia lo spettatore e il gestore del cinema con il sistema. È composta da una interfaccia grafica web, e da un'altra testuale. Lo spettatore ha a disposizione entrambe, mentre il gestore può operare solamente tramite quella testuale.
 
-* **Persistence**: contiene la logica utile per interfacciarsi al database che memorizza tutte le informazioni gestite dal sistema. Per gestire le interazioni col database è stato utilizzato il pattern [DAO](https://www.tutorialspoint.com/design_pattern/data_access_object_pattern.htm) (Data Access Object).
+* **Persistence**: contiene la logica utile per interfacciarsi al database che memorizza tutte le informazioni gestite dal sistema. Per gestire le interazioni col database è stato utilizzato il pattern DAO (Data Access Object).
 
 *** 
 
