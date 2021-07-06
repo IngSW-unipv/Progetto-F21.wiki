@@ -19,7 +19,7 @@
 ## UC2: Gestione della programmazione da parte dell'amministratore
 
 La procedura di programmazione delle proiezioni è un operazione a discrezione dell'amministratore (generalmente è settimanale). 
-L'amministratore dello specifico cinema si autentica, così può accedere alla programmazione corrente del cinema, tramite interfaccia testuale, e da li aggiungere/togliere proiezioni per i film. Inoltre può modificare il tipo di sconto, che verrà applicato in seguito alle nuove prenotazioni effettuate da uno spettatore.
+L'amministratore dello specifico cinema si autentica, così può accedere alla programmazione corrente del cinema, tramite interfaccia testuale, e da li aggiungere/rimuovere proiezioni dei film.
 
 ***
 
@@ -58,27 +58,12 @@ L'amministratore dello specifico cinema si autentica, così può accedere alla p
 
 ## UC4: Gestione dei posti nelle sale fisiche da parte del cinema
 
-La procedura di modifica della struttura delle sale è un'operazione rara, siccome è legata a un cambiamento fisico della struttura che ospita il cinema. L'amministratore che vuole modificare la struttura, effettua direttamente la modifica sul DB.
+La procedura di modifica della struttura delle sale è un'operazione rara, siccome è legata a un cambiamento fisico della struttura che ospita il cinema. L'amministratore che vuole modificare la struttura, effettua direttamente la modifica sul database.
 
-<!--
-L'amministratore dello specifico cinema si autentica. Gli vengono mostrate dal sito web le diverse sale presenti all'interno del "suo" cinema. Egli può inserire nuove sale fisiche, modificare gli attributi di quelle già presenti oppure eliminarle. La caratteristica principale di questo use case riguarda l' inserimento della disposizione dei posti della singola sala su una planimetria standard, eventualmente modificabile (qualora necessario).
--->
 ***
 
+## UC5: Gestione degli sconti applicati
+
+Il gestore del cinema può decidere quale tipo di sconto applicare alle nuove prenotazioni che gli spettatori effettueranno in futuro. Il gestore deve autenticarsi nel sistema, selezionare l'apposita voce del menù che gli permette di cambiare la strategia di sconto e inserire il nome di quella che vuole che sia applicata.
 
 
-<!-- USE CASE TITLE LIST:
-- UC1: Visualizzare programmazione film (scelta giorno e orario)
-  - ci sono posti?
-*** 
-- UC2: Gestione programmazione da parte del cinema
-***
-- UC3: Comprare il biglietto (anche cumulativo) (online o in presenza)
-      (bisogna tenere traccia degli utenti oppure una volta comprato il biglietto viene dato al cliente e   finisce lì?)
-      - login utente / gestione profilo?
-      - Gestione pagamenti
-***
-- ## UC4: Gestione dei posti nelle sale fisiche da parte del cinema (inserimento della disposizione dei posti delle sale su una planimetria modificabile/standard)
-***
-- ## UC5: Verifica biglietti da parte del cinema (all'ingresso?)
--->
