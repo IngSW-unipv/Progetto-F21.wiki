@@ -33,7 +33,7 @@ Essi si dividono in tre categorie:
 
 > ### _2.1 Requisiti di prodotto:_
 
-* Generare un PDF contenete le informazioni inerenti la prenotazione (conferma pagamento ed informazioni proiezione film selezionata) che non sia di dimensioni troppo eccessive (nell'ordine di qualche MByte al massimo);
+* Generare un PDF contenente le informazioni inerenti la prenotazione (conferma pagamento ed informazioni proiezione film selezionata) che non sia di dimensioni troppo eccessive (nell'ordine di qualche MByte al massimo);
 * L'email con le informazioni inerenti l'avvenuto pagamento e l'informazione della proiezione selezionata deve arrivare al diretto interessato (lo spettatore che ha prenotato), entro al massimo 30 minuti;
 * Il sistema deve garantire una persistenza delle informazioni inerenti le prenotazioni, in alcuni casi specifici (ad esempio se due persone stanno prenotando contemporaneamente, o se per qualche altro motivo la transazione dovesse fallire);
 * Il sistema deve effettuare un tentativo di transazione.
