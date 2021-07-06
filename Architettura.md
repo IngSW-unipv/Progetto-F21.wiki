@@ -28,7 +28,7 @@ Le principali funzionalità sono quelle coperte dal caso d'uso UC3, sono le segu
 Suddividiamo concettualmente in sotto moduli la parte di modello:
 
 ### PhysicalSeat & Room  
-Consistono nella rappresentazione fisica del cinema stesso, concettualmente composto dalle sale di proiezione, modellate con la classe `Room`, che a loro volta contengono i posti fisci modellizzati con la classe `PhysicalSeat`. Ciascun posto può essere di una tipologia tra standard e premium, implementata tramite l'enumeration `TypeOfSeat` e dai suoi valori `NORMAL` e `PREMIUM`. 
+Consistono nella rappresentazione fisica del cinema, concettualmente composto dalle sale di proiezione, modellate con la classe `Room`, che a loro volta contengono i posti fisci modellizzati con la classe `PhysicalSeat`. Ciascun posto può essere di una tipologia tra standard e premium, implementata tramite l'enumeration `TypeOfSeat` e dai suoi valori `NORMAL` e `PREMIUM`. 
    
 ### Payment  
 Per implementare i pagamenti ci siamo appoggiati al pattern Adapter. In questo modo tramite l'interfaccia `PaymentAdapter`, è possibile gestire forme di pagamento eterogenee. Il metodo di pagamento da noi implementato è `GreatNorthernAccounting` che quindi implementerà l'interfaccia `PaymentAdapter`, la quale gli fornirà il metodo `pay()` necessario per poter gestire il pagamento. 
