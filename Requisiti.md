@@ -5,20 +5,20 @@ Definizioni di servizi che il sistema deve fornire. Indicano come il sistema dov
 --> 
 
 Il sistema deve consentire:
-* Allo spettatore la visualizzazione della programmazione dei film nelle diverse sale.
-* Allo spettatore la visualizzazione degli spettacoli di un determinato film.
-* Allo spettatore la visualizzazione interessato nel prenotare dei posti per una proiezione dei posti disponibili.
-* La prenotazione allo spettatore dei posti a una determinata proiezione.
+* La visualizzazione della programmazione dei film nelle diverse sale.
+* La visualizzazione degli spettacoli di un determinato film.
+* La visualizzazione dei posti disponibili per una proiezione.
+* La prenotazione dei posti per una determinata proiezione da parte dello spettatore.
 * La gestione di eventuali problematiche che si possono verificare al momento dell'acquisto del biglietto.
 * La possibilità di poter prenotare più posti per una determinata proiezione contemporaneamente.
 * La gestione concorrente delle prenotazioni.
-* L'eventualità di effettuare sconti su biglietti.
+* La possibilità di applicare delle politiche di sconto sui biglietti.
 * Gestione di coupon emessi dal cinema, utilizzabili una sola volta.
 * L'invio via mail della conferma di avvenuta prenotazione e dei relativi biglietti.
-* Di mostrare spettacoli futuri.
-* Di non permettere pagamenti con carte scadute.
-* Al gestore di programmare le proiezioni eliminando quelle già esistenti o creandone di nuove.
-* Al gestore di poter decidere quali sconti verranno gestiti dal cinema per future prenotazioni.
+* La visualizzazione di proiezioni futuri.
+* Di permettere il pagamento di prenotazione co metodi di pagamento non scaduti.
+* La programmazione delle proiezioni da parte del gestore eliminando quelle già esistenti o creandone di nuove.
+* La scelta da parte del gestore della politica di sconto da applicare per future prenotazioni.
 
 ***
 
