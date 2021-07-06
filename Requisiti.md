@@ -5,19 +5,18 @@ Definizioni di servizi che il sistema deve fornire. Indicano come il sistema dov
 --> 
 
 Il sistema deve consentire:
-* La programmazione delle proiezione dei film nelle diverse sale;
-* Mostrare i film disponibili in un determinato cinema, in una specifica data e il numero di posti ancora disponibili;
-* La possibilità di aggiungere nuove sale, permettendo di disporre i posti in qualche configurazione specifica;
-* La possibilità di mostrare a chi vuole prenotare la partecipazione alla visione di uno specifico film i posti disponibili in quella determinata sala (e quelli già occupati);
-* La prenotazione di un determinato evento (trasmissione di un film) da parte di un qualsiasi spettatore;
-* La gestione di eventuali problematiche che si possono verificare al momento dell'acquisto del biglietto;
-* La possibilità di poter prenotare più posti di una determinata proiezione contemporaneamente (ad esempio una coppia, o una comitiva);  
-* La gestione concorrente delle prenotazioni;
-* L'eventualità di effettuare sconti su biglietti;
-* Gestione di coupon emessi dal cinema, usabili solo una volta; 
-* L'invio della ricevuta di avvenuto pagamento e del relativo biglietto per certificare la prenotazione del film;
-* Di controllare il biglietto mostrato dallo spettatore, nella data in cui si presenta per visionare il film;
-* Di effettuare controlli sulle date (ovviamente: datetime visione del film >= datetime in cui lo spettatore sta acquistando il biglietto per la visione di quello specifico film). 
+* Allo spettatore della visualizzazione della programmazione dei film nelle diverse sale.
+* Allo spettatore della visualizzazione degli spettacoli di un determinato film.
+* Allo spettatore della visualizzazione interessato nel prenotare dei posti per una proiezione dei posti disponibili.
+* La prenotazione allo spettatore dei posti a una determinata proiezione.
+* La gestione di eventuali problematiche che si possono verificare al momento dell'acquisto del biglietto.
+* La possibilità di poter prenotare più posti per una determinata proiezione contemporaneamente.
+* La gestione concorrente delle prenotazioni.
+* L'eventualità di effettuare sconti su biglietti.
+* Gestione di coupon emessi dal cinema, utilizzabili una sola volta.
+* L'invio via mail della conferma di avvenuta prenotazione e dei relativi biglietti.
+* Di mostrare spettacoli futuri.
+* Di non permettere pagamenti con carte scadute.
 
 ***
 
