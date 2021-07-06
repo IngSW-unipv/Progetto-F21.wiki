@@ -17,49 +17,51 @@ Le principali moduli del progetto sono:
 Adibita a svolgere la funzione di controller è la classe **Cinema**. La classe Cinema è responsabile quindi di operare sulla logica di dominio in seguito a comandi provenienti dalle interfacce utente.
 
 Le principali funzionalità sono quelle coperte dal caso d'uso UC3, sono le seguenti:  
-* Creare una prenotazione, tramite il metodo `createReservation()`;
-* Selezionare la proiezione desiderata, tramite il metodo `setReservationProjection()`;
-* Aggiungere i posti alla prenotazione, tramite il metodo `addSeatToReservation()`;
-* Inserire i dati dello spettatore, tramite il metodo `setReservationPurchaser()`;
-* Inserire i dati necessari al pagamento, tramite il metodo `setReservationPaymentCard()`;
-* Acquistare il biglietto della prenotazione, tramite il metodo `buyReservation()`;
+* Creare una prenotazione, tramite il metodo `createReservation()`.
+* Selezionare la proiezione desiderata, tramite il metodo `setReservationProjection()`.
+* Aggiungere i posti alla prenotazione, tramite il metodo `addSeatToReservation()`.
+* Inserire i dati dello spettatore, tramite il metodo `setReservationPurchaser()`.
+* Inserire i dati necessari al pagamento, tramite il metodo `setReservationPaymentCard()`.
+* Acquistare il biglietto della prenotazione, tramite il metodo `buyReservation()`.
 * Mandare la prenotazione all'indirizzo email dello spettatore, tramite il metodo `sendReservationEmail()`.
 
 ***
 
 ## MODEL  
+Suddividiamo concettualmente in sotto moduli la parte di modello:
+
 ### PhysicalSeat & Room  
-Consiste nella rappresentazione fisica del cinema stesso, composta quindi dalle sale di quest'ultimo. Chiaramente ogni sala sarà costituita da rispettivi posti. Quest'ultimi si diversificano per tipologia (standard, premium). 
+Consistono nella rappresentazione fisica del cinema stesso, concettualmente composto dalle sale di proiezione, modellizzate con la classe `Room`, che a loro volta contengono i posti fisci modellizzati con la classe `PhysicalSeat`. Ciascun posto può essere di una tipologia tra standard e premium, implementata tramite l'enumeration `TypeOfSeat` e dai suoi valori `NORMAL` e `PREMIUM`. 
    
 ### Payment  
-Per implementare i pagamenti ci siamo appoggiati al pattern Adapter. In questo modo tramite l'interfaccia **PaymentAdapter**, è possibile gestire forme di pagamento digitali eterogenee. Il metodo di pagamento da noi implementato è **GreatNorthernAccounting**. Quest'ultimo implementerà l'interfaccia **PaymentAdapter**, la quale gli fornirà il metodo (**pay()**) necessario per poter gestire il pagamento. 
+Per implementare i pagamenti ci siamo appoggiati al pattern Adapter. In questo modo tramite l'interfaccia `PaymentAdapter`, è possibile gestire forme di pagamento eterogenee. Il metodo di pagamento da noi implementato è `GreatNorthernAccounting` che quindi implementerà l'interfaccia `PaymentAdapter`, la quale gli fornirà il metodo `pay()` necessario per poter gestire il pagamento. 
 
 ### Projection
-Consiste nella rappresentazione della proiezione e dei posti della sala per ogni specifica proiezione (**ProjectionSeat**). Ognuno dei ProjectionSeat corrisponde ad un posto fisico della sala della specifica proiezione, con la differenza che essi possono essere occupati dagli spettatori (in questo modo potremmo fare una distinzione tra i posti liberi e i posti occupati). Tra i metodi più importanti abbiamo quelli che riguardano l'occupazione/liberazione dei posti di una specifica proiezioni. Nello specifico: 
-* **checkIfSeatIsAvailable()**: consente di verificare se quel posto è libero o se è già stato occupato;
-* **getNumberAvailableSeat()**: numero di posti ancora liberi per quella proiezione; 
-* **takeSeat()**: permette di occupare un determinato posto; 
-* **freeSeat()**: permette di liberare un determinato posto.  
+Consiste nella modellizzazione del concetto di proiezione di un film `Movie` in una determinata sala `Room` e per la quale sono occupati dei posti. I posti in una proiezione sono modellizzati tramite la classe `ProjectionSeat` per distinguere il fatto che in una sala fisica possono esserci più proiezioni nel tempo, ognuna delle quali gestisce gli stessi posti fisici, ma le occupazioni dei posti in proiezioni diverse devono essere indipendenti. Ognuno dei `ProjectionSeat` corrisponde allora ad un posto fisico della sala della specifica proiezione.
+Le funzionalità  cardine sono quelle che riguardano l'occupazione e la liberazione dei posti:
+* Verifica della disponibilità di un posto per una proiezione tramite il metodo`checkIfSeatIsAvailable()`.
+* Controllo del numero di posti disponibili in sala per una proiezione tramite il metodo `getNumberAvailableSeat()`.
+* Occupazione di un posto tramite il metodo `takeSeat()`.
+* Liberazione di un posto tramite il metodo `freeSeat()`.  
 
 
 ### Reservation
-Si compone di 2 elementi principali: reservation e discount.  
+Si compone di 4 classi principali `Reservation`, `Discount`, `Coupon`. e `Spectator`
 
-* **Reservation**: rappresenta la vera e propria prenotazione. Contiene metodi importanti come:  
- 
-    - **getTotal()**: consente di calcolare il totale della prenotazione, a fronte di eventuali sconti o coupon applicati;
-    - **buy()**: consente di occupare effettivamente i posti scelti e di pagare la prenotazione;
-    - **addSeat()**: consente di aggiungere un posto alla prenotazione, prima che siano effettivamente occupati tramite la chiamata di **buy()**;
-    - **removeSeat()**: consente di rimuovere un posto dalla prenotazione.  
+* `Reservation`: modellizza il concetto di prenotazione le cui funzionalità principali sono:
+    - Il calcolo del totale da pagare tenendo conto degli sconti e dei coupon attraverso il metodo `getTotal()`.
+    - Aggiungere un posto alla prenotazione che si sta facendo tramite il metodo `addSeat()`.
+    - Rimuovere un posto dalla prenotazione che si sta facendo tramite il metodo `removeSeat()`.  
+    - Effettuare il pagamento dei biglietti che si vuole comprare rendendo definitiva l'occupazione dei posti attraverso il metodo `buy()`.
 
-* **Discount**: permette di applicare sconti sul prezzo della prenotazione. Per gestire i vari sconti si ricorre al pattern Strategy, di conseguenza avremo un'interfaccia **ReservationDiscountStrategy** con il metodo **getTotal()**. Ci sarà una classe per ogni tipo di sconto (Età, Data, Numero di persone) che attuerà l'interfaccia Strategy e di conseguenza implementerà il metodo **getTotal()** con un apposito algoritmo.    
-Oltre a questa tipologia di sconti esistono i **Coupon** emessi dal cinema stesso, che consentono di effettuare un ulteriore sconto sul totale se inseriti. Questi ultimi, potranno essere utilizzati una sola volta.
+* `Discount`: permette di applicare sconti sul prezzo della prenotazione. Per gestire gli sconti si ricorre al pattern Strategy, di conseguenza avremo un'interfaccia `ReservationDiscountStrategy` con il metodo `getTotal()`. Si ha una classe per ogni tipo di sconto (Età, Data, Numero di persone) che implementerà l'interfaccia Strategy e il metodo `getTotal()`.    
 
-### Spectator
-Consiste nell'astrazione dello spettatore che effettuerà una prenotazione per la visione di un film. 
+* `Coupon`: Modellizza il concetto di sconto applicabile una sola volta su una sola prenotazione tramite l'utilizzo di un codice promozionale. L'effetto che ha il coupon sul totale è quello di uno sconto di una somma fissa e non di una percentuale.
+
+* `Spectator`: Modellizza lo spettatore che effettuerà una prenotazione.
 
 ### Movie
-Consiste nella rappresentazione di un film, ovvero di tutte le sue caratteristiche (titolo, descrizione, generi, cast, direttori,...). 
+Consiste nella modellizzazione di un film di tutte le i suoi attributi: titolo, descrizione, generi del film, cast, direttori, valutazione (un intero che va da 0 a 5 come le stelle di vari siti) e le informazioni riguardanti la locandina (l'URL della locandina che deve essere presente all'interno delle directory del sistema) e l'URL del trailer.
 
 ***
 
