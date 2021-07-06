@@ -66,13 +66,13 @@ Consiste nella modellizzazione di un film di tutte le i suoi attributi: titolo, 
 ***
 
 ## VIEW
-### CLI
-* **ADMIN**: permette all'amministratore del cinema di poter effettuare le operazioni base principali (aggiunta/rimozione proiezioni, modifica sconti applicati sulle nuove prenotazioni emesse dal cinema), una volta effettuato il login. Il metodo principale è **insertNewProjections()**. Quest'ultimo permette all'amministratore di svolgere il compito più importante, ovvero aggiungere una proiezione. Nel caso voglia rimuovere una proiezione, si appoggerà al metodo **removeProjections()**.
+### Command Line Interface
+* **Lato gestore del cinema**: permette al gestore del cinema di poter effettuare le operazioni di gestione delle proiezioni come l'aggiunta e la di proiezioni col metodo `insertNewProjections()` e la rimozione di queste tramite il metodo `removeProjections()`. Permette anche la gestione della strategia di sconto tramite il metodo `changeNewReservationsDiscountStrategy()`.
 
-* **USER**: permette allo spettatore di poter : visualizzare i film attualmente proiettati, visualizzare le proiezioni dei film, selezionare i posti per la prenotazione, inserire dati personali e della propria carta di credito, pagare (usufruendo di eventuali sconti) e ricevere l'email di conferma della avvenuta prenotazione con in allegato il resoconto della prenotazione.
+* **Lato spettatore**: permette allo spettatore di visualizzare i film attualmente proiettati, visualizzare le proiezioni dei film, selezionare i posti per la prenotazione, inserire dati personali e della propria carta di credito, pagare usufruendo di eventuali sconti e in seguito ricevere l'email di conferma della avvenuta prenotazione con in allegato i biglietti della proiezione.
 
-### WEBGUI
-Permette di replicare le medesime azioni svolte dall'User della CLI, tramite un'interfaccia web grafica. <!-- Spiegare qualche metodo --> 
+### Web Graphic User Interface
+Permette di replicare le medesime azioni svolte dallo spettatore della CLI, tramite un'interfaccia web grafica.
 
 ***
 
