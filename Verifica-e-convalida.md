@@ -1,15 +1,15 @@
 ## VERIFICA E CONVALIDA
 
-In questo progetto il test di unità viene fatto sulla classe Reservation tramite JUnit.I test effettuati sono:
+In questo progetto il test di unità viene fatto sulla classe Reservation tramite JUnit. I test effettuati sono:
 
-* `testProgressiveAssignment()`: controllo dell'assegnamento progressivo di una prenotazione.
-* `testPurchaseDate()`: controllo bontà della data di una prenotazione.
-* `testAlreadyTakenSeat()`: controllo occupazione posti, qualora due clienti abbiano selezionato lo stesso posto prima di effettuare il pagamento effettivo.
-* `testCoupon()`: controllo funzionamento coupon e verifica che siano monouso.
-* `testPrices()`: controllo prezzi applicando lo sconto per età (si può testare gli altri tipi di sconto implementati).
-* `testRoomSeatNotExists()`: controllo validità posto selezionato.
-* `testOnOtherSpectatorInfo()`: controllo coerenza numero posti occupati rispetto al numero di persone (con età idonea ad usufruire dello sconto) dichiarate nella prenotazione.
-* `testSendEmail()`: controllo invio email.
+* `testProgressiveAssignment()`: verifica che due prenotazioni generate contemporaneamente non possano avere lo stesso progressivo.
+* `testPurchaseDate()`: verifica che la data della prenotazione sia corretta.
+* `testAlreadyTakenSeat()`: verifica che due clienti non possano selezionare lo stesso posto prima di effettuare il pagamento effettivo.
+* `testCoupon()`: verifica che i coupon utilizzati non possano più essere riutilizzati.
+* `testPrices()`: verifica che il prezzo totale sia scontato correttamente applicando lo sconto per età.
+* `testRoomSeatNotExists()`: verifica che il sistema non consenta la selezione di posti non esistenti in una certa sala.
+* `testOnOtherSpectatorInfo()`: verifica che il numero di persone per cui si cerca di applicare lo sconto sull'età sia conforme al numero di posti occupati.
+* `testSendEmail()`: verifica del corretto invio della email con il report.
 
 
 
