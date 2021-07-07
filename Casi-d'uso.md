@@ -8,7 +8,7 @@
     - *Cinema*: Ha interesse a mostrare i film che proietta, in modo da attirare spettatori che acquistino biglietti.
 - **Garanzia di successo**: Viene mostrato l'elenco dei film che il cinema proietterà.
 - **Scenario principale di successo**: Lo spettatore:
-    1. Entra nel sito web. La home page contiene le proiezioni in programma per il periodo previsto dal cinema con uno stralcio della sinossi del film. Nell'evenienza può usufruire della barra di ricerca.
+    1. Entra nel sito web. La home page contiene un elenco di film, per i quali il cinema ha previsto delle proiezioni, con uno stralcio di sinossi e il relativo link al trailer. Nell'evenienza può usufruire della barra di ricerca.
     1. Se lo spettatore è interessato ad avere più dettagli sui film, clicca sul film di cui vuole sapere di più. La pagina a cui viene portato è la scheda del film contenente la sinossi completa, il cast, il trailer, la regia, la durata, la valutazione su 5 stelle del film e le proiezioni che sono programmate per il film selezionato.
 - **Requisiti speciali**: La visualizzazione delle programmazioni deve essere disponibile sia via web, che tramite interfaccia testuale.
 - **Frequenza di ripetizione**: A richiesta degli spettatori del cinema.
