@@ -40,7 +40,7 @@ Essi si dividono in tre categorie:
 
 > ### _2.2 Requisiti organizzativi:_
 
-* Sviluppo di una piattaforma _web based_ che consenta di gestire tutte le operazioni descritte nella parte dei requisiti funzionali accessibile dai principali browser.
+* Sviluppo di una piattaforma _web based_ che consenta di gestire tutte le operazioni, descritte nella parte dei requisiti funzionali, riguardanti le funzionalità a disposizione dello spettatore;
 * Sviluppo di un database che consenta di immagazzinare tutte le informazioni che servono al sistema, per garantire la persistenza dei dati.
 * Sfruttare il servizio di posta elettronica (SMTP) per poter inviare una email allo spettatore, contenente la ricevuta dell'avvenuto pagamento e le informazioni relative al suo biglietto.
 * Implementare un'interfaccia grafica web basata sull'architettura client/server HTTP. 
@@ -48,14 +48,6 @@ Essi si dividono in tre categorie:
 * La documentazione e il codice del progetto sono implementati sulla piattaforma di GitHub.
 <!--* "Comunicazione" con i maggiori gestori dei diversi possibili circuiti di pagamento, che lo spettatore può selezionare come metodi di pagamento, al momento dell'acquisto del/dei biglietto/i (es: Nexi, Mastercard, ecc...); 
 -->
-
-
-> ### _2.3 Requisiti esterni:_
-<!--*(NON USATA) Gestione del pagamento online con doppia autenticazione: 
-   * https://www.agendadigitale.eu/cittadinanza-digitale/pagamenti-digitali/pagamento-online-con-doppia-autenticazione-tutto-quello-che-ce-da-sapere/
--->
-* Copyright ( può ricorre qualora si inserissero loghi/immagini all'interno della GUI, o in altri casi)
-   * https://www.altalex.com/guide/copyright
 
 ***
 
