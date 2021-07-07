@@ -40,7 +40,7 @@ Essi si dividono in tre categorie:
 
 > ### _2.2 Requisiti organizzativi:_
 
-* Sviluppo di una piattaforma _web based_ che consenta di gestire tutte le operazioni, descritte nella parte dei requisiti funzionali, riguardanti le funzionalità a disposizione dello spettatore;
+* Sviluppo di una piattaforma _web based_ che consenta di gestire tutte le operazioni, descritte nella parte dei requisiti funzionali, riguardanti le funzionalità a disposizione dello spettatore.
 * Sviluppo di un database che consenta di immagazzinare tutte le informazioni che servono al sistema, per garantire la persistenza dei dati.
 * Sfruttare il servizio di posta elettronica (SMTP) per poter inviare una email allo spettatore, contenente la ricevuta dell'avvenuto pagamento e le informazioni relative al suo biglietto.
 * Implementare un'interfaccia grafica web basata sull'architettura client/server HTTP. 
