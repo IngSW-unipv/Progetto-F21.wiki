@@ -42,7 +42,7 @@ L'amministratore dello specifico cinema si autentica, così può accedere alla p
     1. Inserisce i dati personali (nome, cognome, email) e dati relativi al pagamento (titolare carta, n. carta, cvv, data scadenza). Inoltre può inserire un coupon.
     1. Inserisce, se presenti, il numero di persone aventi età inferiore o superiore a quella necessaria per ottenere lo sconto.
     1. Conferma il pagamento.
-    1. Riceve la ricevuta, all'indirizzo email precedentemente inserito.
+    1. Riceve la ricevuta all'indirizzo email precedentemente inserito.
 - **Scenari alternativi**:
     1. Se la fascia oraria selezionata dallo spettatore non ha posti liberi lo spettatore non ha modo di prenotare nessun posto, quindi le uniche opzioni che ha sono quelle di cambiare proiezione (che sia solo la data o anche il film) oppure di non comprare nulla e uscire dal sistema.
     1. Se almeno uno dei posti prenotati è stato già acquistato da un altro spettatore contemporaneamente alla fase di scelta dello spettatore corrente viene generato un messaggio di errore, viene impedito l'acquisto e lo spettatore deve reinserire tutti i posti di suo interesse.
