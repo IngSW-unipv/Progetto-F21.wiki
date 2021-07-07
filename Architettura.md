@@ -25,10 +25,10 @@ Suddividiamo concettualmente in sotto moduli la parte di modello:
 Consistono nella rappresentazione fisica del cinema, concettualmente composto dalle sale di proiezione, modellate con la classe `Room`, che a loro volta contengono i posti fisci modellizzati con la classe `PhysicalSeat`. Ciascun posto può essere di una tipologia tra standard e premium, implementata tramite l'enumeration `TypeOfSeat` e dai suoi valori `NORMAL` e `PREMIUM`. 
    
 ### Payment  
-Per implementare i pagamenti ci siamo appoggiati al pattern Adapter. In questo modo tramite l'interfaccia `PaymentAdapter`, è possibile gestire forme di pagamento eterogenee. GreatNorthernAccounting espone i suoi metodi attraverso la sua API, implementando l'interfaccia PaymentAdapte
+Per implementare i pagamenti ci siamo appoggiati al pattern Adapter. In questo modo tramite l'interfaccia `PaymentAdapter`, è possibile gestire forme di pagamento eterogenee. `GreatNorthernAccounting` espone i suoi metodi attraverso la sua API, implementando l'interfaccia PaymentAdapter.
 
 ### Projection
-Consiste nella modellizzazione del concetto di proiezione di un film Movie, per la quale sono occupati dei posti, in una determinata Room. I posti in una proiezione sono modellati tramite la classe ProjectionSeat per distinguere il fatto che in una sala fisica possono esserci più proiezioni nel tempo, ognuna delle quali gestisce gli stessi posti fisici, ma le occupazioni dei posti in proiezioni diverse devono essere indipendenti. Le funzionalità cardine sono quelle che riguardano l'occupazione e la liberazione dei posti:
+Consiste nella modellizzazione del concetto di proiezione di un film `Movie`, per la quale sono occupati dei posti, in una determinata `Room`. I posti in una proiezione sono modellati tramite la classe `ProjectionSeat` per distinguere il fatto che in una sala fisica possono esserci più proiezioni nel tempo, ognuna delle quali gestisce gli stessi posti fisici, ma le occupazioni dei posti in proiezioni diverse devono essere indipendenti. Le funzionalità cardine sono quelle che riguardano l'occupazione e la liberazione dei posti:
 * Verifica della disponibilità di un posto per una proiezione tramite il metodo`checkIfSeatIsAvailable()`.
 * Controllo del numero di posti disponibili in sala per una proiezione tramite il metodo `getNumberAvailableSeat()`.
 * Occupazione di un posto tramite il metodo `takeSeat()`.
