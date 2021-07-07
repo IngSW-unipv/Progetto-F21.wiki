@@ -37,18 +37,18 @@ L'amministratore dello specifico cinema si autentica, così può accedere alla p
 - **Precondizioni**: Lo spettatore deve aver selezionato il film di interesse.
 - **Garanzia di successo**: Il successo della transazione per il pagamento (unitamente alle relative tasse) viene registrato. La prenotazione viene memorizzata e i posti disponibili vengono aggiornati. Viene inviata una ricevuta allo spettatore unitamente al biglietto acquistato.
 - **Scenario principale di successo**: Lo spettatore:
-    1. Seleziona la data e la fascia oraria desiderata.
+    1. Seleziona la data e l'ora desiderata.
     1. Effettua la scelta del posto (o dei posti) tra quelli disponibili.
     1. Inserisce i dati personali (nome, cognome, email) e dati relativi al pagamento (titolare carta, n. carta, cvv, data scadenza). Inoltre può inserire un coupon.
     1. Inserisce, se presenti, il numero di persone aventi età inferiore o superiore a quella necessaria per ottenere lo sconto.
     1. Conferma il pagamento.
-    1. Riceve il biglietto, congiuntamente alla ricevuta, all'indirizzo email precedentemente inserito.
+    1. Riceve la ricevuta, all'indirizzo email precedentemente inserito.
 - **Scenari alternativi**:
     1. Se la fascia oraria selezionata dallo spettatore non ha posti liberi lo spettatore non ha modo di prenotare nessun posto, quindi le uniche opzioni che ha sono quelle di cambiare proiezione (che sia solo la data o anche il film) oppure di non comprare nulla e uscire dal sistema.
     1. Se almeno uno dei posti prenotati è stato già acquistato da un altro spettatore contemporaneamente alla fase di scelta dello spettatore corrente viene generato un messaggio di errore, viene impedito l'acquisto e lo spettatore deve reinserire tutti i posti di suo interesse.
     1. Se la transazione di pagamento non va a buon fine lo spettatore viene informato e l'acquisto non viene fatto.
 - **Requisiti speciali**: Il sito web deve essere accessibile tramite le più recenti versioni dei browser principali sul mercato.
-- **Varianti tecnologiche e dei dati**: Il sito web fornisce allo spettatore il biglietto e la relativa ricevuta in formato PDF.
+- **Varianti tecnologiche e dei dati**: Il sito web fornisce allo spettatore la ricevuta in formato PDF.
 - **Frequenza di ripetizione**: A richiesta degli spettatori del cinema.
 - **Varie**: Funzionalità aggiuntive estese:
     1. Identificazione automatica del posto o dell'insieme di posti da prenotare (basandosi sulle preferenze dello spettatore, su algoritmi di gestione della frammentazione dei posti in sala...). Il requisito di progetto è comunque rispetto, visto che lo spettatore ha la possibilità di scegliere posti adiacenti.
