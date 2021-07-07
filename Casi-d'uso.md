@@ -56,7 +56,7 @@ L'amministratore dello specifico cinema si autentica, così può accedere alla p
 
 ***
 
-## UC5: Gestione degli sconti applicati
+## UC4: Gestione degli sconti applicati
 
 Il gestore del cinema può decidere quale tipo di sconto applicare alle nuove prenotazioni che gli spettatori effettueranno in futuro. Il gestore deve autenticarsi nel sistema, selezionare l'apposita voce del menù che gli permette di cambiare la strategia di sconto e inserire il nome di quella che vuole che sia applicata.
 
