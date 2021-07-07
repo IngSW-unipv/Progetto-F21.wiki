@@ -56,12 +56,6 @@ L'amministratore dello specifico cinema si autentica, così può accedere alla p
 
 ***
 
-## UC4: Gestione dei posti nelle sale fisiche da parte del cinema
-
-La procedura di modifica della struttura delle sale è un'operazione rara, siccome è legata a un cambiamento fisico della struttura che ospita il cinema. L'amministratore che vuole modificare la struttura, effettua direttamente la modifica sul database.
-
-***
-
 ## UC5: Gestione degli sconti applicati
 
 Il gestore del cinema può decidere quale tipo di sconto applicare alle nuove prenotazioni che gli spettatori effettueranno in futuro. Il gestore deve autenticarsi nel sistema, selezionare l'apposita voce del menù che gli permette di cambiare la strategia di sconto e inserire il nome di quella che vuole che sia applicata.
