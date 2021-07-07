@@ -28,8 +28,7 @@ Consistono nella rappresentazione fisica del cinema, concettualmente composto da
 Per implementare i pagamenti ci siamo appoggiati al pattern Adapter. In questo modo tramite l'interfaccia `PaymentAdapter`, è possibile gestire forme di pagamento eterogenee. GreatNorthernAccounting espone i suoi metodi attraverso la sua API, implementando l'interfaccia PaymentAdapte
 
 ### Projection
-Consiste nella modellizzazione del concetto di proiezione di un film `Movie` in una determinata sala `Room` e per la quale sono occupati dei posti. I posti in una proiezione sono modellati tramite la classe `ProjectionSeat` per distinguere il fatto che in una sala fisica possono esserci più proiezioni nel tempo, ognuna delle quali gestisce gli stessi posti fisici, ma le occupazioni dei posti in proiezioni diverse devono essere indipendenti. Ognuno dei `ProjectionSeat` corrisponde allora ad un posto fisico della sala della specifica proiezione.
-Le funzionalità  cardine sono quelle che riguardano l'occupazione e la liberazione dei posti:
+Consiste nella modellizzazione del concetto di proiezione di un film Movie, per la quale sono occupati dei posti, in una determinata Room. I posti in una proiezione sono modellati tramite la classe ProjectionSeat per distinguere il fatto che in una sala fisica possono esserci più proiezioni nel tempo, ognuna delle quali gestisce gli stessi posti fisici, ma le occupazioni dei posti in proiezioni diverse devono essere indipendenti. Le funzionalità cardine sono quelle che riguardano l'occupazione e la liberazione dei posti:
 * Verifica della disponibilità di un posto per una proiezione tramite il metodo`checkIfSeatIsAvailable()`.
 * Controllo del numero di posti disponibili in sala per una proiezione tramite il metodo `getNumberAvailableSeat()`.
 * Occupazione di un posto tramite il metodo `takeSeat()`.
