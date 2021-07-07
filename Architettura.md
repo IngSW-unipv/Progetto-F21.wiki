@@ -13,7 +13,14 @@ I principali moduli del progetto sono:
 
 Adibita a svolgere la funzione di controller è la classe **Cinema**. Essa è responsabile quindi di operare sulla logica di dominio in seguito a comandi provenienti dalle interfacce utente.
 
-Ha quindi il ruolo di interfacciare i diversi componenti della logica di dominio in modo tale da abbassare l’accoppiamento tra i moduli backend che implementano compiti specializzati e le interfacce utente, che potranno avere accesso alle funzionalità di tali moduli attraverso chiamate ai metodi del controller.
+Ha quindi il ruolo di interfacciare i diversi componenti della logica di dominio in modo tale da abbassare l’accoppiamento tra i moduli backend che implementano compiti specializzati e le interfacce utente, che potranno avere accesso alle funzionalità di tali moduli attraverso chiamate ai metodi del controller. Le principali funzionalità sono le seguenti:  
+* Creare una prenotazione, tramite il metodo `createReservation()`.
+* Selezionare la proiezione desiderata, tramite il metodo `setReservationProjection()`.
+* Aggiungere i posti alla prenotazione, tramite il metodo `addSeatToReservation()`.
+* Inserire i dati dello spettatore, tramite il metodo `setReservationPurchaser()`.
+* Inserire i dati necessari al pagamento, tramite il metodo `setReservationPaymentCard()`.
+* Acquistare il biglietto della prenotazione, tramite il metodo `buyReservation()`.
+* Mandare la prenotazione all'indirizzo email dello spettatore, tramite il metodo `sendReservationEmail()`.
 
 
 ***
