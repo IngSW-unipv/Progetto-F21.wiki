@@ -44,10 +44,10 @@ Consiste nella modellizzazione del concetto di proiezione di un `Movie`, per la 
 
 ### Reservation
 Modellizza il concetto di prenotazione le cui funzionalità principali sono:
-    - Il calcolo del totale da pagare tenendo conto degli sconti e dei coupon attraverso il metodo `getTotal()`.
-    - Aggiungere un posto alla prenotazione che si sta facendo tramite il metodo `addSeat()`.
-    - Rimuovere un posto dalla prenotazione che si sta facendo tramite il metodo `removeSeat()`.  
-    - Effettuare il pagamento dei biglietti che si vuole comprare rendendo definitiva l'occupazione dei posti attraverso il metodo `buy()`.
+  - Il calcolo del totale da pagare tenendo conto degli sconti e dei coupon, attraverso il metodo `getTotal()`.
+  - Aggiungere un posto alla prenotazione che si sta facendo, tramite il metodo `addSeat()`.
+  - Rimuovere un posto dalla prenotazione che si sta facendo, tramite il metodo `removeSeat()`.  
+  - Effettuare il pagamento dei biglietti che si vuole comprare rendendo definitiva l'occupazione dei posti attraverso il metodo `buy()`.
 
 ### Discount
 Permette di applicare sconti sul prezzo della prenotazione. Per gestire gli sconti si ricorre al pattern Strategy, di conseguenza avremo un'interfaccia `IReservationDiscountStrategy` con il metodo `getTotal()`. Si ha una classe per ogni tipo di sconto (`AGE`, `DAY`, `NUMBER`) che estende la classe più generale `Discount`, che a sua volta implementa l'interfaccia Strategy. Ovviamente ogni classe di sconto ha una sua implementazione interna del metodo `getTotal()`.   
