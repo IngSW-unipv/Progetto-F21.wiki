@@ -26,13 +26,13 @@ Ha quindi il ruolo di interfacciare i diversi componenti della logica di dominio
 ***
 
 ## MODEL  
-Suddividiamo concettualmente in sotto moduli la parte di modello:
+Suddividiamo concettualmente in sotto-moduli la parte di modello:
 
 ### PhysicalSeat & Room  
 Consistono nella rappresentazione fisica del cinema, concettualmente composto dalle sale di proiezione, modellate con la classe `Room`, che a loro volta contengono i posti fisci modellizzati con la classe `PhysicalSeat`. Ciascun posto può essere di una tipologia tra standard e premium, implementata tramite l'enumeration `TypeOfSeat` e dai suoi valori `NORMAL` e `PREMIUM`. 
    
-### Payment  
-Per implementare i pagamenti ci siamo appoggiati al pattern Adapter. In questo modo tramite l'interfaccia `PaymentAdapter`, è possibile gestire forme di pagamento eterogenee. `GreatNorthernAccounting` espone i suoi metodi attraverso la sua API, implementando l'interfaccia PaymentAdapter.
+### Payment 
+Per implementare i pagamenti ci siamo appoggiati al pattern Adapter. In questo modo tramite l'interfaccia `PaymentAdapter`, è possibile gestire forme di pagamento eterogenee. `GreatNorthernAccounting` espone i suoi metodi attraverso la sua API, implementando l'interfaccia PaymentAdapter. La `PaymentCard` è lo strumento utilizzato dallo spettatore per poter acquistare la `Reservation` effettuata.
 
 ### Projection
 Consiste nella modellizzazione del concetto di proiezione di un `Movie`, per la quale sono occupati dei posti, in una determinata `Room`. I posti in una proiezione sono modellati tramite la classe `ProjectionSeat` per distinguere il fatto che in una sala fisica possono esserci più proiezioni nel tempo, ognuna delle quali gestisce gli stessi posti fisici, ma le occupazioni dei posti in proiezioni diverse devono essere indipendenti. Le funzionalità cardine sono quelle che riguardano l'occupazione e la liberazione dei posti:
@@ -50,7 +50,7 @@ Modellizza il concetto di prenotazione le cui funzionalità principali sono:
     - Effettuare il pagamento dei biglietti che si vuole comprare rendendo definitiva l'occupazione dei posti attraverso il metodo `buy()`.
 
 ### Discount
-Permette di applicare sconti sul prezzo della prenotazione. Per gestire gli sconti si ricorre al pattern Strategy, di conseguenza avremo un'interfaccia `ReservationDiscountStrategy` con il metodo `getTotal()`. Si ha una classe per ogni tipo di sconto (età, data, numero di persone) che implementa l'interfaccia Strategy e il metodo `getTotal()`.    
+Permette di applicare sconti sul prezzo della prenotazione. Per gestire gli sconti si ricorre al pattern Strategy, di conseguenza avremo un'interfaccia `ReservationDiscountStrategy` con il metodo `getTotal()`. Si ha una classe per ogni tipo di sconto (età, data, numero di persone) che estende la classe più generale `Discount`, che a sua volta implementa l'interfaccia Strategy. Ovviamente ogni classe di sconto ha una sua implementazione interna del metodo `getTotal()`.   
 
 ### Coupon
 Modellizza il concetto di sconto applicabile una sola volta su una sola prenotazione tramite l'utilizzo di un codice promozionale. L'effetto che ha il coupon sul totale è quello di uno sconto di una somma fissa e non di una percentuale.
