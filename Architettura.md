@@ -25,7 +25,7 @@ Suddividiamo concettualmente in sotto moduli la parte di modello:
 Consistono nella rappresentazione fisica del cinema, concettualmente composto dalle sale di proiezione, modellate con la classe `Room`, che a loro volta contengono i posti fisci modellizzati con la classe `PhysicalSeat`. Ciascun posto può essere di una tipologia tra standard e premium, implementata tramite l'enumeration `TypeOfSeat` e dai suoi valori `NORMAL` e `PREMIUM`. 
    
 ### Payment  
-Per implementare i pagamenti ci siamo appoggiati al pattern Adapter. In questo modo tramite l'interfaccia `PaymentAdapter`, è possibile gestire forme di pagamento eterogenee. Il metodo di pagamento da noi implementato è `GreatNorthernAccounting` che quindi implementerà l'interfaccia `PaymentAdapter`, la quale gli fornirà il metodo `pay()` necessario per poter gestire il pagamento. 
+Per implementare i pagamenti ci siamo appoggiati al pattern Adapter. In questo modo tramite l'interfaccia `PaymentAdapter`, è possibile gestire forme di pagamento eterogenee. GreatNorthernAccounting espone i suoi metodi attraverso la sua API, implementando l'interfaccia PaymentAdapte
 
 ### Projection
 Consiste nella modellizzazione del concetto di proiezione di un film `Movie` in una determinata sala `Room` e per la quale sono occupati dei posti. I posti in una proiezione sono modellati tramite la classe `ProjectionSeat` per distinguere il fatto che in una sala fisica possono esserci più proiezioni nel tempo, ognuna delle quali gestisce gli stessi posti fisici, ma le occupazioni dei posti in proiezioni diverse devono essere indipendenti. Ognuno dei `ProjectionSeat` corrisponde allora ad un posto fisico della sala della specifica proiezione.
@@ -52,7 +52,7 @@ Si compone di 4 classi principali `Reservation`, `Discount`, `Coupon`. e `Specta
 * `Spectator`: Modellizza lo spettatore che effettuerà una prenotazione.
 
 ### Movie
-Consiste nella modellizzazione di un film di tutte le i suoi attributi: titolo, descrizione, generi del film, cast, direttori, valutazione (un intero che va da 0 a 5 come le stelle di vari siti) e le informazioni riguardanti la locandina (l'URL della locandina che deve essere presente all'interno delle directory del sistema) e l'URL del trailer.
+Consiste nella modellizzazione di un film e di tutti i suoi attributi: titolo, descrizione, generi, cast, direttori, valutazione (su un massimo di cinque stelle) e gli URL del trailer e della locandina.
 
 ***
 
