@@ -8,7 +8,8 @@
     - *Cinema*: Ha interesse a mostrare i film che proietta, in modo da attirare spettatori che acquistino biglietti.
 - **Garanzia di successo**: Viene mostrato l'elenco dei film che il cinema proietterà.
 - **Scenario principale di successo**: Lo spettatore:
-    1. Entra nel sito web. La home page contiene un elenco di film, per i quali il cinema ha previsto delle proiezioni, con uno stralcio di sinossi e il relativo link al trailer. Nell'evenienza può usufruire della barra di ricerca.
+    1. Entra nel sito web. La home page contiene l'elenco dei film per i quali il cinema ha previsto delle proiezioni, con una parte della sinossi e il link al trailer del film.
+    1. Nel caso in cui lo spettatore voglia cercare un film specifico, può usufruire della barra di ricerca.
     1. Se lo spettatore è interessato ad avere più dettagli sui film, clicca sul film di cui vuole sapere di più. La pagina a cui viene portato è la scheda del film contenente la sinossi completa, il cast, il trailer, la regia, la durata, la valutazione su 5 stelle del film e le proiezioni che sono programmate per il film selezionato.
 - **Requisiti speciali**: La visualizzazione delle programmazioni deve essere disponibile sia via web, che tramite interfaccia testuale.
 - **Frequenza di ripetizione**: A richiesta degli spettatori del cinema.
@@ -44,7 +45,7 @@ L'amministratore dello specifico cinema si autentica, così può accedere alla p
     1. Conferma il pagamento.
     1. Riceve la ricevuta all'indirizzo email precedentemente inserito.
 - **Scenari alternativi**:
-    1. Se la fascia oraria selezionata dallo spettatore non ha posti liberi lo spettatore non ha modo di prenotare nessun posto, quindi le uniche opzioni che ha sono quelle di cambiare proiezione (che sia solo la data o anche il film) oppure di non comprare nulla e uscire dal sistema.
+    1. Se l'ora selezionata dallo spettatore non ha posti liberi lo spettatore non ha modo di prenotare nessun posto, quindi le uniche opzioni che ha sono quelle di cambiare proiezione (che sia solo la data o anche il film) oppure di non comprare nulla e uscire dal sistema.
     1. Se almeno uno dei posti prenotati è stato già acquistato da un altro spettatore contemporaneamente alla fase di scelta dello spettatore corrente viene generato un messaggio di errore, viene impedito l'acquisto e lo spettatore deve reinserire tutti i posti di suo interesse.
     1. Se la transazione di pagamento non va a buon fine lo spettatore viene informato e l'acquisto non viene fatto.
 - **Requisiti speciali**: Il sito web deve essere accessibile tramite le più recenti versioni dei browser principali sul mercato.
