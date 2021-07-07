@@ -16,7 +16,7 @@ Il sistema deve consentire:
 * Gestione di coupon emessi dal cinema, utilizzabili una sola volta.
 * L'invio via mail della conferma di avvenuta prenotazione e dei relativi biglietti.
 * La visualizzazione di proiezioni future.
-* Di permettere il pagamento di prenotazione co metodi di pagamento non scaduti.
+* Di permettere il pagamento di prenotazione con metodi di pagamento non scaduti.
 * La programmazione delle proiezioni da parte del gestore eliminando quelle già esistenti o creandone di nuove.
 * La scelta da parte del gestore della politica di sconto da applicare per future prenotazioni.
 
