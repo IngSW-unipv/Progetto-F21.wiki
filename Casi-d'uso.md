@@ -46,7 +46,7 @@ L'amministratore dello specifico cinema si autentica, così può accedere alla p
     1. Riceve la ricevuta all'indirizzo email precedentemente inserito.
 - **Scenari alternativi**:
     1. Se l'ora selezionata dallo spettatore non ha posti liberi lo spettatore non ha modo di prenotare nessun posto, quindi le uniche opzioni che ha sono quelle di cambiare proiezione (che sia solo la data o anche il film) oppure di non comprare nulla e uscire dal sistema.
-    1. Se almeno uno dei posti prenotati è stato già acquistato da un altro spettatore mentre si sta finalizzando l’acquisto, viene generato un messaggio di errore, impedito l'acquisto e lo spettatore dovrà ripetere la procedura.
+    1. Se almeno uno dei posti che si intende prenotare è stato già acquistato da un altro spettatore mentre si sta finalizzando l’acquisto, viene generato un messaggio di errore, impedito l'acquisto e lo spettatore dovrà ripetere la procedura.
     1. Se la transazione di pagamento non va a buon fine lo spettatore viene informato e i posti non vengono riservati.
 - **Requisiti speciali**: Il sito web deve essere accessibile tramite le più recenti versioni dei browser principali sul mercato.
 - **Varianti tecnologiche e dei dati**: Il sito web fornisce allo spettatore il riepilogo dell’avvenuta prenotazione tramite un documento PDF.
