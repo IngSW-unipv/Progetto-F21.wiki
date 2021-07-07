@@ -48,7 +48,7 @@ L'amministratore dello specifico cinema si autentica, così può accedere alla p
     1. Se almeno uno dei posti prenotati è stato già acquistato da un altro spettatore contemporaneamente alla fase di scelta dello spettatore corrente viene generato un messaggio di errore, viene impedito l'acquisto e lo spettatore deve reinserire tutti i posti di suo interesse.
     1. Se la transazione di pagamento non va a buon fine lo spettatore viene informato e l'acquisto non viene fatto.
 - **Requisiti speciali**: Il sito web deve essere accessibile tramite le più recenti versioni dei browser principali sul mercato.
-- **Varianti tecnologiche e dei dati**: Il sito web fornisce allo spettatore la ricevuta in formato PDF.
+- **Varianti tecnologiche e dei dati**: Il sito web fornisce allo spettatore il riepilogo dell’avvenuta prenotazione tramite un documento PDF.
 - **Frequenza di ripetizione**: A richiesta degli spettatori del cinema.
 - **Varie**: Funzionalità aggiuntive estese:
     1. Identificazione automatica del posto o dell'insieme di posti da prenotare (basandosi sulle preferenze dello spettatore, su algoritmi di gestione della frammentazione dei posti in sala...). Il requisito di progetto è comunque rispetto, visto che lo spettatore ha la possibilità di scegliere posti adiacenti.
