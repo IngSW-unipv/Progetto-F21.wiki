@@ -44,7 +44,7 @@ Si compone di 4 classi principali `Reservation`, `Discount`, `Coupon`. e `Specta
     - Rimuovere un posto dalla prenotazione che si sta facendo tramite il metodo `removeSeat()`.  
     - Effettuare il pagamento dei biglietti che si vuole comprare rendendo definitiva l'occupazione dei posti attraverso il metodo `buy()`.
 
-* `Discount`: permette di applicare sconti sul prezzo della prenotazione. Per gestire gli sconti si ricorre al pattern Strategy, di conseguenza avremo un'interfaccia `ReservationDiscountStrategy` con il metodo `getTotal()`. Si ha una classe per ogni tipo di sconto (Età, Data, Numero di persone) che implementerà l'interfaccia Strategy e il metodo `getTotal()`.    
+* `Discount`: permette di applicare sconti sul prezzo della prenotazione. Per gestire gli sconti si ricorre al pattern Strategy, di conseguenza avremo un'interfaccia `ReservationDiscountStrategy` con il metodo `getTotal()`. Si ha una classe per ogni tipo di sconto (Età, Data, Numero di persone) che implementa l'interfaccia Strategy e il metodo `getTotal()`.    
 
 * `Coupon`: Modellizza il concetto di sconto applicabile una sola volta su una sola prenotazione tramite l'utilizzo di un codice promozionale. L'effetto che ha il coupon sul totale è quello di uno sconto di una somma fissa e non di una percentuale.
 
