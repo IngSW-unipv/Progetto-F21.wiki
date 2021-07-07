@@ -40,7 +40,7 @@ L'amministratore dello specifico cinema si autentica, così può accedere alla p
     1. Seleziona la data e l'ora desiderata.
     1. Effettua la scelta del posto (o dei posti) tra quelli disponibili.
     1. Inserisce i dati personali (nome, cognome, email) e dati relativi al pagamento (titolare carta, n. carta, cvv, data scadenza). Inoltre può inserire un coupon.
-    1. Inserisce, se presenti, il numero di persone aventi età inferiore o superiore a quella necessaria per ottenere lo sconto.
+    1. Se è attivo lo sconto per età, inserisce il numero di spettatori con età inferiore ad un’età minima o superiore ad una massima.
     1. Conferma il pagamento.
     1. Riceve la ricevuta all'indirizzo email precedentemente inserito.
 - **Scenari alternativi**:
