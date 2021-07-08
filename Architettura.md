@@ -23,7 +23,7 @@ Ha quindi il ruolo di interfacciare i diversi componenti della logica di dominio
 * Mandare la prenotazione all'indirizzo email dello spettatore, tramite il metodo `sendReservationEmail()`.
 
 ### Handlers
-Hanno compiti che vengono delegati loro quando il Controller ne possa aver bisogno. Nel caso specifico essi sono `EmailHandler` che ha lo scopo di creare e spedire una mail allo `Spectator` che ha effettuato la `Reservation` contenente un messaggio e l'allegato. Questo ultimo viene generato a sua volta dal 'ReportHandler', a partire dalla 'Reservation' passatagli dall''EmailHandler.  
+Hanno compiti che vengono delegati loro quando il `Controller` ne possa aver bisogno. Nel caso specifico essi sono `EmailHandler` che ha lo scopo di creare e spedire una mail allo `Spectator` che ha effettuato la `Reservation` contenente un messaggio e l'allegato. Questo ultimo viene generato a sua volta dal 'ReportHandler', a partire dalla 'Reservation' passatagli dall'`EmailHandler`.  
 
 ***
 
