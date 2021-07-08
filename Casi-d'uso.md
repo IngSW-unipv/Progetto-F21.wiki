@@ -35,13 +35,13 @@ L'amministratore dello specifico cinema si autentica, così può accedere alla p
     - *Fisco*: Ha interesse a percepire le tasse relative all'acquisto del biglietto.
     - *Gestore dei pagamenti*: Ha interesse a garantire la transazione di acquisto del biglietto e i relativi dettagli di pagamento.
     - *Casa produttrice del film*: Ha interesse a ottenere il profitto relativo alla vendita del biglietto.
-- **Precondizioni**: Lo spettatore deve aver selezionato il film di interesse.
+- **Precondizioni**: Lo spettatore deve aver selezionato il film di interesse e il gestore ha attivo lo sconto per età.
 - **Garanzia di successo**: Il successo della transazione per il pagamento (unitamente alle relative tasse) viene registrato. La prenotazione viene memorizzata e i posti disponibili vengono aggiornati. Viene inviata una ricevuta allo spettatore unitamente al biglietto acquistato.
 - **Scenario principale di successo**: Lo spettatore:
     1. Seleziona la data e l'ora desiderata.
     1. Effettua la scelta del posto (o dei posti) tra quelli disponibili.
     1. Inserisce i dati personali (nome, cognome, email) e dati relativi al pagamento (titolare carta, n. carta, cvv, data scadenza). Inoltre può inserire un coupon.
-    1. Se è attivo lo sconto per età, inserisce il numero di spettatori con età inferiore ad un’età minima o superiore ad una massima.
+    1. Inserisce il numero di spettatori con età inferiore ad un’età minima o superiore ad una massima.
     1. Conferma il pagamento.
     1. Riceve la ricevuta all'indirizzo email precedentemente inserito.
 - **Scenari alternativi**:
