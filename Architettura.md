@@ -22,6 +22,8 @@ Ha quindi il ruolo di interfacciare i diversi componenti della logica di dominio
 * Acquistare il biglietto della prenotazione, tramite il metodo `buyReservation()`.
 * Mandare la prenotazione all'indirizzo email dello spettatore, tramite il metodo `sendReservationEmail()`.
 
+### Handlers
+Hanno compiti che vengono delegati loro quando il Controller ne possa aver bisogno. Nel caso specifico essi sono `EmailHandler` che ha lo scopo di creare e spedire una mail allo `Spectator` che ha effettuato la `Reservation` contenente un messaggio e l'allegato. Questo ultimo viene generato a sua volta dal 'ReportHandler', a partire dalla 'Reservation' passatagli dall''EmailHandler.  
 
 ***
 
@@ -40,7 +42,6 @@ Consiste nella modellizzazione del concetto di proiezione di un `Movie`, per la 
 * Controllo del numero di posti disponibili in sala per una proiezione tramite il metodo `getNumberAvailableSeat()`.
 * Occupazione di un posto tramite il metodo `takeSeat()`.
 * Liberazione di un posto tramite il metodo `freeSeat()`.  
-
 
 ### Reservation
 Modellizza il concetto di prenotazione le cui funzionalità principali sono:
@@ -70,7 +71,7 @@ Consiste nella modellizzazione di un film e di tutti i suoi attributi: titolo, d
 * **Lato spettatore**: permette allo spettatore di visualizzare i film attualmente proiettati, visualizzare le proiezioni dei film, selezionare i posti per la prenotazione, inserire dati personali e della propria carta di credito, pagare usufruendo di eventuali sconti e in seguito ricevere l'email di conferma della avvenuta prenotazione con in allegato i biglietti della proiezione.
 
 ### Web Graphic User Interface
-Permette di eseguire le stesse azioni svolte dallo spettatore dalla command line interface tramite un'interfaccia grafica web.
+Permette di eseguire le stesse azioni svolte dallo spettatore dalla command line interface tramite un'interfaccia grafica web. Essa sfrutta un architettura client-server, thin client. 
 
 ***
 
